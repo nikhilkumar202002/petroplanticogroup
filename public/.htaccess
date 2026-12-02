@@ -1,0 +1,10 @@
+# Apache: serve index.html for client-side routes (React Router).
+# The site lives in /demo/. If it moves to the domain root, change /demo/ to / here and BASE in vite.config.js.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /demo/
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /demo/index.html [L]
+</IfModule>

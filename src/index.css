@@ -1,0 +1,176 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   Design tokens (Tailwind v4 theme) — colours taken from the Petroplantico logo
+   ========================================================================== */
+@theme {
+  --color-navy: #0c2043;          /* logo navy */
+  --color-brand: #00719a;         /* logo blue */
+  --color-brand-hover: #005e80;
+  --color-accent: #5fa845;        /* logo green — decorative on light, text on dark */
+  --color-accent-strong: #3d7a2a; /* logo green darkened for small text on white */
+  --color-accent-soft: #9bd48a;
+  --color-deep: #081631;
+  --color-mist: #f4f6f8;
+  --color-ink: #14212d;
+  --color-muted: #5a6a7e;
+  --color-line: #dce3e9;
+  --color-on-dark: #e8eef4;
+  --color-on-dark-muted: #a7b6c6;
+  --color-pending: #8a5a00;
+  --color-pending-bg: #fff4dc;
+  --color-pending-line: #f0d49a;
+  --color-todo: #ffd98a;
+
+  --font-head: "Manrope", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --breakpoint-xs: 30rem; /* 480px */
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+
+  --animate-rise: rise 1000ms var(--ease-out-expo) both;
+  --animate-fade-up: fade-up 800ms var(--ease-out-expo) both;
+  --animate-fade-up-fast: fade-up 450ms var(--ease-out-expo) both;
+  --animate-image-in: image-in 700ms var(--ease-out-expo) both;
+  --animate-hero-image: hero-image 1600ms var(--ease-out-expo) both;
+  --animate-marquee: marquee 18s linear infinite;
+
+  @keyframes rise { from { transform: translateY(105%); } to { transform: translateY(0); } }
+  @keyframes fade-up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  @keyframes image-in { from { opacity: 0; transform: scale(1.04); } to { opacity: 1; transform: none; } }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @keyframes hero-image { from { transform: scale(1.06); } to { transform: none; } }
+}
+
+/* ==========================================================================
+   Layout utilities
+   ========================================================================== */
+@utility container-x {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: 20px;
+  @media (width >= 48rem) { padding-inline: 36px; }
+  @media (width >= 64rem) { padding-inline: clamp(48px, 4.5vw, 80px); }
+}
+@utility section-y {
+  padding-block: clamp(64px, 3.2vw + 52px, 136px);
+}
+@utility text-lead {
+  font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.3125rem);
+}
+@utility h2-display {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: min(clamp(2rem, 1.15rem + 2.55vw, 3.6rem), var(--fit, 100vw));
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+@layer base {
+  :root { --header-h: 84px; --focus: var(--color-brand); }
+  @media (width >= 48rem) { :root { --header-h: 100px; } }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--header-h) + 8px);
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 0.97rem + 0.12vw, 1.0625rem);
+    line-height: 1.65;
+    color: var(--color-ink);
+    background: #fff;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+  .on-dark { --focus: var(--color-accent); }
+}
+
+/* ==========================================================================
+   Reusable components
+   ========================================================================== */
+@layer components {
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 14px;
+    min-height: 52px; padding: 0 24px; border: 1px solid transparent; border-radius: 2px;
+    font-family: var(--font-head); font-size: 0.9375rem; font-weight: 700; white-space: nowrap;
+    transition: background-color 220ms var(--ease-soft), color 220ms var(--ease-soft), border-color 220ms var(--ease-soft);
+  }
+  .btn svg { transition: transform 280ms var(--ease-out-expo); }
+  .btn:hover svg, .btn:focus-visible svg { transform: translateX(4px); }
+  .btn-primary { background: var(--color-brand); border-color: var(--color-brand); color: #fff; }
+  .btn-primary:hover { background: var(--color-brand-hover); border-color: var(--color-brand-hover); }
+  .btn-ghost { color: #fff; border-color: rgb(255 255 255 / 0.42); }
+  .btn-ghost:hover { background: rgb(255 255 255 / 0.08); border-color: #fff; }
+  .btn-outline { color: var(--color-ink); border-color: var(--color-ink); }
+  .btn-outline:hover { background: var(--color-ink); color: #fff; }
+  .btn-sm { min-height: 44px; padding: 0 18px; font-size: 0.875rem; }
+
+  .link-arrow {
+    display: inline-flex; align-items: center; gap: 10px; padding-block: 6px;
+    font-family: var(--font-head); font-weight: 700; font-size: 0.9375rem;
+    color: var(--color-brand); border-bottom: 1px solid currentColor;
+  }
+  .link-arrow svg { transition: transform 280ms var(--ease-out-expo); }
+  .link-arrow:hover svg, .link-arrow:focus-visible svg { transform: translateX(5px); }
+
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 12px; margin-bottom: 20px;
+    font-size: 0.75rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--color-brand);
+  }
+  .eyebrow::before { content: ""; width: 28px; height: 1px; background: currentColor; opacity: 0.7; }
+  .eyebrow-light { color: var(--color-accent-soft); }
+  .eyebrow-light::before { background: var(--color-accent); opacity: 1; }
+
+  /* Hero overlays and technical grids (multi-layer gradients are clearer as CSS) */
+  .hero-overlay {
+    background: linear-gradient(180deg, rgb(12 32 67 / 0.62) 0%, rgb(12 32 67 / 0.72) 55%, rgb(12 32 67 / 0.94) 100%);
+  }
+  @media (width >= 64rem) {
+    .hero-overlay {
+      background:
+        linear-gradient(180deg, rgb(12 32 67 / 0.5) 0%, rgb(12 32 67 / 0) 28%, rgb(12 32 67 / 0.2) 65%, rgb(12 32 67 / 0.9) 100%),
+        linear-gradient(90deg, rgb(12 32 67 / 0.86) 0%, rgb(12 32 67 / 0.45) 50%, rgb(12 32 67 / 0) 100%);
+    }
+  }
+  .hero-grid {
+    background-image:
+      linear-gradient(to right, rgb(255 255 255 / 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+    background-size: 120px 120px;
+    mask-image: linear-gradient(90deg, transparent 0%, #000 30%, #000 70%, transparent 100%);
+  }
+  .tech-grid {
+    background-image:
+      linear-gradient(rgb(95 168 69 / 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(95 168 69 / 0.045) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+  /* Navy / blue / green band taken from the logo */
+  .logo-stripe {
+    background: linear-gradient(90deg, var(--color-navy) 0 33.33%, var(--color-brand) 33.33% 66.66%, var(--color-accent) 66.66% 100%);
+  }
+}
+
+/* ==========================================================================
+   Reduced motion
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 1ms !important;
+    transition-delay: 0ms !important;
+  }
+}
