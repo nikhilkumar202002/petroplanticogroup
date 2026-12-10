@@ -2,7 +2,7 @@ import PageHeader from "../components/shared/PageHeader";
 import EnquiryForm from "../components/shared/EnquiryForm";
 import Icon from "../components/common/Icon";
 import { Eyebrow } from "../components/common/ui";
-import { CONTACT, IMAGES } from "../data/content";
+import { CONTACT_EMAILS, IMAGES } from "../data/content";
 import { usePageMeta } from "../hooks";
 
 export default function ContactPage() {
@@ -11,7 +11,6 @@ export default function ContactPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Contact"
         title="Let's Engineer What's Next."
         intro="Do you have an upcoming project? Tell us about it — we'll help you find the right design solution."
         image={{ ...IMAGES.refinery, position: "70% 50%" }}
@@ -25,17 +24,18 @@ export default function ContactPage() {
             <h2 id="contact-title" className="h2-display mb-6">Talk to our engineering team.</h2>
             <p className="text-lead mb-10 text-muted">Share your requirements using the form and our team will get back to you to discuss the next steps.</p>
 
-            {/* DEV: contact details not yet supplied — do not invent. */}
-            <ul className="grid gap-px overflow-hidden border border-line bg-line">
-              {CONTACT.map((c, i) => (
-                <li key={c.label} className="flex items-center gap-4 bg-white p-5">
-                  <span className="grid size-11 flex-none place-items-center border border-line text-brand">
-                    <Icon name={["pin", "mail", "phone"][i]} className="size-5" />
-                  </span>
-                  <span className="grid">
-                    <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">{c.label}</span>
-                    <span className={c.value ? "font-medium" : "font-medium text-pending"}>{c.value || "To be confirmed"}</span>
-                  </span>
+            <ul aria-label="Email addresses" className="grid gap-px overflow-hidden border border-line bg-line">
+              {CONTACT_EMAILS.map((email) => (
+                <li key={email}>
+                  <a href={`mailto:${email}`} className="group flex items-center gap-4 bg-white p-5 transition-colors hover:bg-mist">
+                    <span className="grid size-11 flex-none place-items-center border border-line text-brand transition-colors group-hover:border-brand">
+                      <Icon name="mail" className="size-5" />
+                    </span>
+                    <span className="grid min-w-0">
+                      <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">Email</span>
+                      <span className="break-all font-medium text-ink group-hover:text-brand">{email}</span>
+                    </span>
+                  </a>
                 </li>
               ))}
             </ul>

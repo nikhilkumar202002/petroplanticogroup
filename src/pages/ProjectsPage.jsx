@@ -14,7 +14,6 @@ export default function ProjectsPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Our Projects"
         title="Engineering Expertise in Action."
         intro="Since our establishment, we have worked to deliver the best services to our clients — completing our projects with excellence and efficiency."
         image={{ ...IMAGES.plant, position: "50% 45%" }}

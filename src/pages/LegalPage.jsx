@@ -13,7 +13,7 @@ const LEGAL = {
       ["Sharing", "We may share information with service providers who help us operate the website or handle enquiries, under appropriate confidentiality obligations, or where required by law."],
       ["Retention", "We keep enquiry information only for as long as needed for the purposes above, or as required by law. [Retention period to be confirmed.]"],
       ["Your rights", "Depending on applicable law, you may request access to, correction of or deletion of your personal information. Contact us using the details below."],
-      ["Contact", "For privacy questions, contact us at [email address to be confirmed]."],
+      ["Contact", "For privacy questions, contact us at info@petroplantico.com."],
     ],
   },
   terms: {
@@ -25,7 +25,7 @@ const LEGAL = {
       ["Limitation of liability", "To the extent permitted by law, Petroplantico is not liable for any loss arising from use of this website or reliance on its content."],
       ["External links", "Links to third-party websites are provided for convenience; we are not responsible for their content."],
       ["Governing law", "These terms are governed by the laws of [jurisdiction to be confirmed]."],
-      ["Contact", "Questions about these terms can be sent to [email address to be confirmed]."],
+      ["Contact", "Questions about these terms can be sent to info@petroplantico.com."],
     ],
   },
 };
@@ -35,7 +35,7 @@ export default function LegalPage({ kind }) {
   usePageMeta(page.title);
   return (
     <>
-      <PageHeader eyebrow="Legal" title={page.title} crumbs={[{ label: page.title }]} />
+      <PageHeader title={page.title} crumbs={[{ label: page.title }]} />
       <section className="section-y">
         <div className="container-x">
           <div className="max-w-[72ch]">

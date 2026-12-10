@@ -288,9 +288,9 @@ export const ABOUT = {
   },
 };
 
-/* ---------------------------------------------------------------- contact (not yet supplied — do not invent) */
-export const CONTACT = [
-  { label: "Address", value: null },
-  { label: "Email", value: null },
-  { label: "Phone", value: null },
+/* ---------------------------------------------------------------- contact */
+export const CONTACT_EMAILS = [
+  "info@petroplantico.com",
+  "eldhose@petroplantico.com",
+  "accounts@petroplantico.com",
 ];

@@ -11,7 +11,6 @@ export default function IndustriesPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Industries"
         title="Engineering for a World of Industries."
         intro="Process, piping and plant design for the sectors that run on complex, safety-critical facilities."
         image={{ ...IMAGES.refinery, position: "18% 70%" }}

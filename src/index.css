@@ -64,7 +64,8 @@
 @utility h2-display {
   font-family: var(--font-head);
   font-weight: 700;
-  font-size: min(clamp(2rem, 1.15rem + 2.55vw, 3.6rem), var(--fit, 100vw));
+  /* Section headings cap at 38px site-wide; --h2-max can override per page */
+  font-size: min(clamp(2rem, 1.15rem + 2.55vw, var(--h2-max, 2.375rem)), var(--fit, 100vw));
   line-height: 1.12;
   letter-spacing: -0.025em;
   text-wrap: balance;

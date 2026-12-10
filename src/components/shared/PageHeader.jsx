@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom";
-import { Eyebrow, Img } from "../common/ui";
+import { Img } from "../common/ui";
 
 /** Dark banner used at the top of every inner page (the header sits transparently over it). */
-export default function PageHeader({ eyebrow, title, intro, image, crumbs = [], children }) {
+export default function PageHeader({ title, intro, image, crumbs = [], children }) {
   return (
     <section className="on-dark relative isolate overflow-hidden bg-navy text-white">
       {image && (
@@ -25,7 +25,6 @@ export default function PageHeader({ eyebrow, title, intro, image, crumbs = [], 
             ))}
           </ol>
         </nav>
-        {eyebrow && <Eyebrow light className="animate-fade-up">{eyebrow}</Eyebrow>}
         <h1 className="max-w-[26ch] animate-fade-up font-head text-[clamp(2rem,1.5rem+1.5vw,2.5rem)] font-bold leading-[1.15] tracking-[-0.03em] [animation-delay:80ms]">
           {title}
         </h1>

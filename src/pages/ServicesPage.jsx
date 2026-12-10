@@ -12,7 +12,6 @@ export default function ServicesPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Our Services"
         title="Engineering Solutions Across the Plant Lifecycle."
         intro="Integrated design capabilities — from process simulation to piping, 3D plant models and automation — for efficient, reliable industrial operations."
         image={{ ...IMAGES.refinery, position: "60% 60%" }}
@@ -34,7 +33,7 @@ export default function ServicesPage() {
                     <span className="h-px w-8 bg-line" />
                     <Icon name={s.icon} className="size-6 text-brand" />
                   </div>
-                  <h2 className="mb-4 font-head text-[clamp(1.75rem,1.3rem+1.5vw,2.75rem)] font-bold leading-tight tracking-[-0.025em]" data-reveal="">{s.title}</h2>
+                  <h2 className="mb-4 font-head text-[clamp(1.75rem,1.3rem+1.5vw,2.375rem)] font-bold leading-tight tracking-[-0.025em]" data-reveal="">{s.title}</h2>
                   <p className="mb-6 text-muted" data-reveal="">{s.intro}</p>
                   <ul className="mb-8 grid gap-x-6 border-t border-line sm:grid-cols-2" data-reveal="">
                     {s.items.map((item) => (

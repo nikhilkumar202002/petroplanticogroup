@@ -14,13 +14,11 @@ export default function ServiceDetailPage() {
   usePageMeta(service ? service.title : "Page not found", service?.intro);
   if (!service) return <NotFoundPage />;
 
-  const index = SERVICES.indexOf(service);
   const others = SERVICES.filter((s) => s.slug !== slug);
 
   return (
     <>
       <PageHeader
-        eyebrow={`Service ${String(index + 1).padStart(2, "0")}`}
         title={service.title}
         intro={service.intro}
         image={service.headerImage}

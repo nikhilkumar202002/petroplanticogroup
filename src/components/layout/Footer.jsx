@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import Icon from "../common/Icon";
-import { CONTACT, INDUSTRIES, SERVICES } from "../../data/content";
+import { CONTACT_EMAILS, INDUSTRIES, SERVICES } from "../../data/content";
 
 const COMPANY = [["About Us", "/about"], ["Services", "/services"], ["Industries", "/industries"], ["Projects", "/projects"], ["Contact", "/contact"]];
 const SHORT = { "process-design": "Process Design", "piping-design": "Piping Design", "3d-plant-design": "3D Plant Design", "distillery-automation": "Distillery Automation" };
@@ -51,13 +51,13 @@ export default function Footer() {
             </Col>
           </nav>
 
-          {/* DEV: address, phone, email and LinkedIn to be supplied — do not invent. */}
           <Col title="Contact" id="footer-contact">
-            <ul className="grid gap-3">
-              {CONTACT.map((c) => (
-                <li key={c.label} className="grid">
-                  <span className="text-[11px] uppercase tracking-[0.14em] opacity-80">{c.label}</span>
-                  <span className={c.value ? "text-on-dark" : "text-todo"}>{c.value || "To be confirmed"}</span>
+            <ul className="grid gap-2">
+              {CONTACT_EMAILS.map((email) => (
+                <li key={email}>
+                  <a href={`mailto:${email}`} className={`${linkCls} inline-flex items-center gap-2.5 break-all text-on-dark`}>
+                    <Icon name="mail" className="size-4 flex-none text-accent-soft" /> {email}
+                  </a>
                 </li>
               ))}
             </ul>
