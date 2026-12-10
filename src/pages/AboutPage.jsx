@@ -12,7 +12,6 @@ export default function AboutPage() {
   return (
     <>
       <PageHeader
-        eyebrow="About Us"
         title={ABOUT.title}
         intro={ABOUT.intro}
         image={{ ...IMAGES.engineers, position: "62% 40%" }}

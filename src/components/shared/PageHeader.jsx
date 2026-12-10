@@ -26,7 +26,7 @@ export default function PageHeader({ eyebrow, title, intro, image, crumbs = [], 
           </ol>
         </nav>
         {eyebrow && <Eyebrow light className="animate-fade-up">{eyebrow}</Eyebrow>}
-        <h1 className="max-w-[18ch] animate-fade-up font-head text-[clamp(2.25rem,1.3rem+3.6vw,4.5rem)] font-bold leading-[1.06] tracking-[-0.03em] [animation-delay:80ms]">
+        <h1 className="max-w-[26ch] animate-fade-up font-head text-[clamp(2rem,1.5rem+1.5vw,2.5rem)] font-bold leading-[1.15] tracking-[-0.03em] [animation-delay:80ms]">
           {title}
         </h1>
         {intro && <p className="text-lead mt-6 max-w-[54ch] animate-fade-up text-on-dark/85 [animation-delay:160ms]">{intro}</p>}
