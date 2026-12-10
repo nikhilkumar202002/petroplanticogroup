@@ -19,6 +19,12 @@ const engineers = { src: `${import.meta.env.BASE_URL}images/engineers-on-site-80
 
 export const IMAGES = { plant, refinery, model, engineers };
 
+/* Service images (square 1254×1254 originals in public/services/) */
+const svc = (name) => ({ src: `${import.meta.env.BASE_URL}images/service-${name}-800.webp`, srcSet: `${import.meta.env.BASE_URL}images/service-${name}-800.webp 800w, ${import.meta.env.BASE_URL}images/service-${name}-1254.webp 1254w`, width: 1254, height: 1254 });
+const svcProcess = svc("process-design");
+const svcPiping = svc("piping-design");
+const svc3d = svc("3d-plant-design");
+
 /* ---------------------------------------------------------------- services */
 /* Order matters: Distillery Automation is listed first everywhere. */
 export const SERVICES = [
@@ -64,8 +70,8 @@ export const SERVICES = [
     short: "Simulation, flowsheets and equipment modelling.",
     text: "From concept to construction documents — simulation-led designs that improve efficiency and optimize capital cost.",
     items: ["Process simulation", "Conceptual flowsheets", "Equipment modelling", "Process optimization"],
-    image: { ...plant, alt: "Process plant with distillation columns, reactors and heat exchangers", position: "40% 50%", sizes: "(min-width: 1024px) 34vw, 92vw" },
-    headerImage: { ...plant, alt: "", position: "40% 45%" },
+    image: { ...svcProcess, alt: "Engineering workstation showing process flow diagrams and a 3D plant model, with a process plant behind", position: "50% 62%", sizes: "(min-width: 1024px) 34vw, 92vw" },
+    headerImage: { ...svcProcess, alt: "", position: "50% 30%" },
     intro: "A full spectrum of process engineering — from concept to definitive design and documentation for construction.",
     overview: [
       "Process design establishes the precise sequence of chemical processes that keeps a plant running smoothly. Our process engineering helps clients improve operational efficiency and optimize capital expenditure, for new plants and for revamps of existing ones.",
@@ -98,8 +104,8 @@ export const SERVICES = [
     short: "3D piping, isometrics and stress analysis.",
     text: "Process and utility piping for petrochemical, offshore, refinery and industrial projects, to international codes.",
     items: ["3D piping modelling", "Isometric drawings", "Piping stress analysis", "Underground piping"],
-    image: { ...refinery, alt: "Insulated process piping and pipe racks across a petrochemical plant", position: "60% 85%", sizes: "(min-width: 1024px) 60vw, 150vw" },
-    headerImage: { ...refinery, alt: "", position: "60% 80%" },
+    image: { ...svcPiping, alt: "Process columns and interconnecting piping across a refinery at sunset", position: "50% 70%", sizes: "(min-width: 1024px) 34vw, 92vw" },
+    headerImage: { ...svcPiping, alt: "", position: "50% 55%" },
     intro: "Piping engineering, 3D piping models and isometric drawings that meet international standards and codes.",
     overview: [
       "Piping is the indispensable bridge between equipment in utility systems — instrument air, water, steam and plant air — and process systems handling powders, granules, solids and liquids. Proper piping design is essential to operating processing facilities inside and outside the plant.",
@@ -130,8 +136,8 @@ export const SERVICES = [
     short: "Clash-free plant models and layouts.",
     text: "Clash-free 3D models that eliminate rework and construction pitfalls — saving time and cost.",
     items: ["Detailed plant modelling", "Equipment placement", "Reactor modelling", "Evaporators & condensers"],
-    image: { ...model, alt: "Illustrative isometric 3D plant model with structure, vessels and pipe routing", position: "50% 50%", sizes: "(min-width: 1024px) 34vw, 92vw" },
-    headerImage: { ...model, alt: "", position: "50% 50%" },
+    image: { ...svc3d, alt: "Isometric 3D model of a chemical plant with columns, vessels and pipe routing over engineering blueprints", position: "50% 50%", sizes: "(min-width: 1024px) 34vw, 92vw" },
+    headerImage: { ...svc3d, alt: "", position: "50% 45%" },
     intro: "Clash-free 3D designs and layouts for petrochemical plants and other energy-sector facilities.",
     overview: [
       "Our 3D plant design services maximize engineering efficiency with clash-free digital designs for plants in the oil & gas, chemical and petrochemical industries — including plants with general and specific service facilities.",
