@@ -8,8 +8,8 @@ const BANNER_VIDEOS = [`${import.meta.env.BASE_URL}video/hero-banner-1.mp4`, `${
 const CAPS = [
   ["process", "Process Engineering"],
   ["piping", "Piping Engineering"],
-  ["cube", "3D Plant Modelling"],
-  ["automation", "Process Automation"],
+  ["cube", "3D Plant Design"],
+  ["automation", "Distillery Automation"],
 ];
 
 const delay = (s) => ({ animationDelay: `${s}s` });
@@ -39,21 +39,21 @@ export default function Hero() {
       <div className="hero-overlay absolute inset-0 -z-10" aria-hidden="true" />
       <div className="hero-grid absolute inset-0 -z-10" aria-hidden="true" />
 
-      <div className="container-x pb-10 pt-[calc(var(--header-h)+64px)] md:pb-[72px] lg:pb-24">
-        <Eyebrow light className="mb-6 animate-fade-up whitespace-nowrap max-xs:text-[10px] max-xs:tracking-[0.1em] max-xs:before:hidden" style={delay(0.05)}>Engineering Design &amp; Industrial Solutions</Eyebrow>
-        <h1 id="hero-title" className="whitespace-nowrap font-head text-[clamp(1.25rem,8.4vw,5.75rem)] font-bold leading-[1.04] tracking-[-0.035em]">
+      <div className="container-x @container pb-10 pt-[calc(var(--header-h)+64px)] md:pb-[72px] lg:pb-24">
+        <Eyebrow light className="mb-6 animate-fade-up whitespace-nowrap max-xs:text-[10px] max-xs:tracking-[0.1em] max-xs:before:hidden" style={delay(0.05)}>Integrated Engineering &amp; Design Solutions</Eyebrow>
+        <h1 id="hero-title" className="whitespace-nowrap font-head text-[min(clamp(1.25rem,1rem+3.6vw,4.5rem),var(--fit))] font-bold leading-[1.06] tracking-[-0.03em]" style={{ "--fit": "4.24cqi" }}>
           <span className="block overflow-hidden pb-[0.06em]">
-            <span className="inline-block animate-rise" style={delay(0.15)}>Engineering Precision.</span>
+            <span className="inline-block animate-rise" style={delay(0.15)}>Industrial Engineering Design Services</span>
           </span>
           <span className="block overflow-hidden pb-[0.06em]">
-            <span className="inline-block animate-rise" style={delay(0.3)}>Industrial <span className="text-accent-soft">Excellence.</span></span>
+            <span className="inline-block animate-rise" style={delay(0.3)}>for Complex <span className="text-accent-soft">Process Industries</span></span>
           </span>
         </h1>
-        <p className="text-lead mt-7 max-w-[34rem] animate-fade-up leading-relaxed text-on-dark/90" style={delay(0.5)}>
-          Integrated engineering design solutions for efficient, reliable and future-ready industrial facilities.
+        <p className="text-lead mt-7 max-w-[40rem] animate-fade-up leading-relaxed text-on-dark/90" style={delay(0.5)}>
+          From process simulation and piping engineering to advanced 3D plant design, we develop integrated engineering solutions for efficient, reliable and sustainable industrial operations.
         </p>
         <div className="mt-9 flex animate-fade-up flex-wrap gap-3" style={delay(0.62)}>
-          <ArrowButton href="#services" className="max-[360px]:w-full">Explore Our Expertise</ArrowButton>
+          <ArrowButton href="#services" className="max-[360px]:w-full">Explore Our Services</ArrowButton>
           <ArrowButton to="/contact" variant="ghost" className="max-[360px]:w-full">Discuss Your Project</ArrowButton>
         </div>
       </div>

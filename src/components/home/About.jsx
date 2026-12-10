@@ -1,13 +1,5 @@
-import Icon from "../common/Icon";
 import { ArrowLink, Eyebrow, Img, twoLines } from "../common/ui";
 import { IMAGES } from "../../data/content";
-
-const POINTS = [
-  ["layers", "Integrated engineering expertise"],
-  ["cube", "Advanced design technologies"],
-  ["shield", "Safety-focused engineering"],
-  ["compass", "International design standards"],
-];
 
 export default function About() {
   return (
@@ -24,18 +16,15 @@ export default function About() {
 
         <div className="@container lg:col-span-5 lg:col-start-8">
           <Eyebrow data-reveal="">01 / Who We Are</Eyebrow>
-          <h2 id="about-title" className="h2-display mb-7 whitespace-nowrap" data-reveal="" {...twoLines(["Designing Today.", "Engineering Tomorrow."])} />
+          <h2 id="about-title" className="h2-display mb-7 whitespace-nowrap" data-reveal="" {...twoLines(["Your Engineering Partner for", "Industrial Plant Development"])} />
           <p className="text-lead leading-normal" data-reveal="">
-            Petroplantico is an engineering design company specializing in process design, piping engineering and 3D plant modelling for the chemical, petrochemical, oil &amp; gas and power industries.
+            Petroplantico Group is an industrial engineering design company providing integrated engineering and consultancy solutions for chemical, petrochemical, oil &amp; gas, power and process industries.
           </p>
-          <ul className="my-7 grid border-t border-line md:grid-cols-2 md:gap-x-8">
-            {POINTS.map(([icon, text]) => (
-              <li key={text} data-reveal="" className="flex items-center gap-3.5 border-b border-line py-4 font-head font-semibold">
-                <Icon name={icon} className="size-5 text-brand" /> {text}
-              </li>
-            ))}
-          </ul>
-          <ArrowLink to="/about" data-reveal="">Discover Petroplantico</ArrowLink>
+          <div className="mb-8 mt-5 grid gap-4 text-muted" data-reveal="">
+            <p>Our expertise spans chemical process simulation, industrial piping design, equipment modelling, detailed 3D plant design and process automation.</p>
+            <p>By combining engineering principles with advanced digital design technologies, we help industrial businesses develop new facilities, optimize existing plants and address complex engineering challenges.</p>
+          </div>
+          <ArrowLink to="/about" data-reveal="">About Petroplantico</ArrowLink>
         </div>
       </div>
     </section>

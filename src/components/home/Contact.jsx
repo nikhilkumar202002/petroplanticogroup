@@ -1,5 +1,5 @@
 import EnquiryForm from "../shared/EnquiryForm";
-import { ArrowButton, Eyebrow, Img, twoLines } from "../common/ui";
+import { ArrowButton, Img, twoLines } from "../common/ui";
 import { IMAGES } from "../../data/content";
 
 export default function Contact() {
@@ -18,13 +18,11 @@ export default function Contact() {
 
       <div className="container-x grid items-center gap-12 lg:grid-cols-12 lg:gap-x-6 lg:gap-y-0">
         <div className="@container lg:col-span-6">
-          <Eyebrow light data-reveal="">Your Next Project Starts Here</Eyebrow>
           <h2 id="cta-title" className="mb-6 whitespace-nowrap font-head text-[min(clamp(2.5rem,1.4rem+3.8vw,5rem),var(--fit))] font-bold leading-[1.04] tracking-[-0.035em]" data-reveal=""
-              {...twoLines(["Let's Engineer", "What's Next."])} />
-          <p className="text-lead mb-9 max-w-[40ch] text-on-dark/85" data-reveal="">Tell us about your project and we'll help you find the right design solution.</p>
+              {...twoLines(["Looking for an Industrial", "Engineering Design Partner?"])} />
+          <p className="text-lead mb-9 max-w-[46ch] text-on-dark/85" data-reveal="">Whether you are developing a new processing facility, expanding an existing plant or optimising industrial operations, our engineering team can help you explore the right design solutions.</p>
           <div className="flex flex-wrap gap-3" data-reveal="">
-            <ArrowButton href="#enquiry" onClick={focusForm} className="max-[360px]:w-full">Discuss Your Project</ArrowButton>
-            <ArrowButton to="/contact" variant="ghost" className="max-[360px]:w-full">Contact Our Team</ArrowButton>
+            <ArrowButton href="#enquiry" onClick={focusForm} className="max-[420px]:w-full">Discuss Your Engineering Requirements</ArrowButton>
           </div>
         </div>
 

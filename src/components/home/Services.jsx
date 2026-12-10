@@ -1,8 +1,14 @@
 import { useRef, useState } from "react";
 import Icon from "../common/Icon";
 import { ArrowLink, Img, SectionHead } from "../common/ui";
-import { SERVICES } from "../../data/content";
+import { HOME, SERVICES } from "../../data/content";
 import { arrowKeyHandler, useIsDesktop } from "../../hooks";
+
+/* Homepage order: Distillery Automation first, then the rest in their usual order. */
+const ORDERED = [
+  ...SERVICES.filter((s) => s.slug === "distillery-automation"),
+  ...SERVICES.filter((s) => s.slug !== "distillery-automation"),
+];
 
 /**
  * Desktop (≥1024px): four horizontal panels, the active one expands.
@@ -23,14 +29,15 @@ export default function Services() {
         <SectionHead
           split
           id="services-title"
-          label="02 / Our Expertise"
-          title={["Engineering Solutions", "Across the Plant Lifecycle."]}
-          text="Integrated design capabilities for efficient, reliable industrial operations."
+          label="02 / Our Engineering Capabilities"
+          title={["Comprehensive Industrial", "Engineering Solutions"]}
+          text="From conceptual engineering to detailed design, our multidisciplinary capabilities support industrial projects across different stages of plant development."
         />
 
         <div className="border-t border-line lg:flex lg:h-[clamp(520px,40vw,580px)] lg:border lg:bg-white">
-          {SERVICES.map((s, i) => {
+          {ORDERED.map((s, i) => {
             const open = current === i;
+            const copy = { ...s, ...HOME.services[s.slug] };
             return (
               <article
                 key={s.slug}
@@ -59,7 +66,7 @@ export default function Services() {
                       className={`font-head text-[19px] font-bold leading-tight tracking-[-0.015em] md:text-2xl
                         ${open ? "lg:whitespace-nowrap lg:text-[26px]" : "lg:mt-auto lg:rotate-180 lg:whitespace-nowrap lg:text-xl lg:[writing-mode:vertical-rl]"}`}
                     >
-                      {s.title}
+                      {copy.title}
                     </span>
                     <Icon name="plus" className={`transition-transform duration-300 lg:hidden ${open ? "rotate-45" : ""}`} />
                   </button>
@@ -76,16 +83,16 @@ export default function Services() {
                       <Img image={s.image} className="size-full animate-image-in object-cover transition-transform duration-[900ms] group-hover:scale-[1.03]" />
                     </div>
                     <div className="lg:overflow-auto lg:px-9 lg:py-8">
-                      <p className="mb-5 animate-fade-up-fast text-muted">{s.text}</p>
-                      <ul className="mb-6 animate-fade-up-fast border-t border-line [animation-delay:60ms]">
-                        {s.items.map((item) => (
+                      <p className="mb-5 animate-fade-up-fast text-muted">{copy.text}</p>
+                      {copy.items.length > 0 && <ul className="mb-6 animate-fade-up-fast border-t border-line [animation-delay:60ms]">
+                        {copy.items.map((item) => (
                           <li key={item} className="relative border-b border-line py-2.5 pl-[22px] text-[15px] font-medium before:absolute before:left-0.5 before:top-1/2 before:h-px before:w-2 before:bg-brand">
                             {item}
                           </li>
                         ))}
-                      </ul>
+                      </ul>}
                       <ArrowLink to={`/services/${s.slug}`} className="animate-fade-up-fast [animation-delay:120ms]">
-                        Explore Service
+                        {copy.cta}
                       </ArrowLink>
                     </div>
                   </div>

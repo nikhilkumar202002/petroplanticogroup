@@ -189,30 +189,103 @@ export const STEPS = [
 ];
 
 export const ADVANTAGES = [
-  { key: "feature", icon: "layers", title: "Integrated Engineering Expertise", text: "Process, piping, equipment, structures and controls specialists — one design team." },
-  { key: "tech", icon: "cube", title: "Advanced Design Technology", text: "Leading process simulators and modelling software." },
-  { key: "quality", icon: "shield", title: "Quality & Safety", text: "Designed to international quality standards." },
-  { key: "cost", icon: "coin", title: "Cost-Effective Solutions", text: "Optimized designs for new builds and revamps." },
-  { key: "client", icon: "handshake", title: "Client-Centric Approach", text: "Continuous communication at every stage." },
-  { key: "schedule", icon: "clock", title: "Committed to Schedules", text: "Timely execution, within project timelines." },
+  { key: "feature", icon: "layers", title: "Multidisciplinary Engineering", text: "Integrated process, piping and plant design capabilities for coordinated project development." },
+  { key: "tech", icon: "cube", title: "Advanced Design Technologies", text: "Process simulation and digital modelling tools supporting accurate engineering decisions." },
+  { key: "quality", icon: "compass", title: "Quality-Focused Engineering", text: "Engineering designs developed with consideration for applicable industry standards and project specifications." },
+  { key: "cost", icon: "coin", title: "Cost-Effective Design", text: "Optimised engineering approaches focused on reducing avoidable rework and supporting efficient project execution." },
+  { key: "client", icon: "shield", title: "Safety and Reliability", text: "Practical design solutions that consider operational safety, accessibility and maintainability." },
+  { key: "schedule", icon: "handshake", title: "Client-Centric Approach", text: "Engineering solutions aligned with each project's technical, operational and commercial requirements." },
 ];
+
+/* ---------------------------------------------------------------- homepage copy
+   Homepage-only wording. Shared data (SERVICES, INDUSTRIES, STEPS) stays as-is
+   because the inner pages use it. */
+export const HOME = {
+  services: {
+    "process-design": {
+      title: "Process Design Engineering",
+      text: "Develop efficient industrial processes through advanced simulation, equipment modelling and process optimisation.",
+      items: ["Chemical process simulation", "Conceptual flowsheet development", "Process equipment modelling", "Process optimisation"],
+      cta: "Explore Process Engineering",
+    },
+    "piping-design": {
+      title: "Piping Design & Engineering",
+      text: "Develop coordinated industrial piping systems with consideration for safety, reliability, constructability and applicable engineering standards.",
+      items: ["3D piping modelling", "Piping layout and isometric drawings", "Piping stress analysis", "Underground piping design"],
+      cta: "Explore Piping Engineering",
+    },
+    "3d-plant-design": {
+      title: "3D Plant Design & Modelling",
+      text: "Visualise complex industrial facilities through detailed digital plant models that support engineering coordination and efficient construction planning.",
+      items: ["Detailed 3D plant modelling", "Equipment layout and positioning", "Clash detection", "Plant layout optimisation"],
+      cta: "Explore 3D Plant Design",
+    },
+    "distillery-automation": {
+      title: "Distillery Automation",
+      text: "Integrated engineering and automation solutions focused on improving process control, operational consistency and distillery performance.",
+      items: [],
+      cta: "Explore Distillery Automation",
+    },
+  },
+  industries: [
+    { id: "chemical", icon: "flask", name: "Chemical Industry", text: "Process simulation, equipment modelling and engineering design for chemical manufacturing facilities." },
+    { id: "petrochemical", icon: "refinery", name: "Petrochemical Industry", text: "Integrated process and piping engineering solutions for complex petrochemical operations." },
+    { id: "oil-gas", icon: "drop", name: "Oil & Gas", text: "Engineering design services for refineries, processing facilities and industrial piping infrastructure." },
+    { id: "power-energy", icon: "bolt", name: "Power & Energy", text: "Process plant engineering and utility piping design for energy-related industrial facilities." },
+    { id: "pharmaceutical", icon: "capsule", name: "Pharmaceutical Industry", text: "Coordinated piping and plant design solutions for pharmaceutical manufacturing facilities." },
+  ],
+  steps: [
+    { title: "Requirement Analysis", text: "Understand project objectives, technical specifications and operational requirements." },
+    { title: "Conceptual Engineering", text: "Develop preliminary process concepts, flowsheets and engineering alternatives." },
+    { title: "Detailed Engineering", text: "Prepare coordinated process designs, piping layouts and detailed 3D plant models." },
+    { title: "Design Validation", text: "Review engineering designs for technical consistency, spatial conflicts and project requirements." },
+    { title: "Engineering Documentation", text: "Deliver agreed engineering models, drawings and technical documentation to support project execution." },
+  ],
+};
 
 /* ---------------------------------------------------------------- about page */
 export const ABOUT = {
-  intro: "With integrated expertise in advanced design technologies, we deliver comprehensive solutions for optimal plant performance.",
+  title: "An Integrated Industrial Engineering Design Company",
+  intro: "Combining engineering expertise, advanced design technologies and practical industrial knowledge to develop reliable plant engineering solutions.",
+  whoTitle: "Engineering Expertise for Evolving Industrial Needs",
   story: [
-    "Petroplantico offers engineering design services to the chemical, petrochemical and power industries, with in-depth experience in long-term partnerships across the petrochemical, chemical, gas and oil sectors.",
-    "We design with advanced chemical process simulators and leading modelling software. Our engineers produce detailed industrial 3D designs for reactors, evaporators and condensers, and efficient, functional piping designs for oil & gas, chemical and petrochemical facilities.",
+    "Petroplantico Group specialises in industrial engineering design and consultancy services for chemical, petrochemical, oil & gas, power and pharmaceutical industries.",
+    "Our integrated engineering capabilities cover process development, chemical process simulation, industrial piping design, equipment modelling, 3D plant design and distillery automation.",
+    "We understand the technical complexities involved in developing and operating industrial facilities. Our engineering approach considers process efficiency, equipment integration, plant accessibility, safety and project economics.",
+    "From conceptual engineering to detailed design and documentation, we support industrial businesses in developing new facilities and optimising existing plants.",
   ],
-  whyUs: "Petroplantico is a technical partner that helps plant owners build new, profitable plants and optimize existing ones through well-engineered plant, process and piping designs. Our team combines in-depth knowledge of engineering principles with a clear understanding of the limits and demands of today's industry.",
+  pillarsTitle: "Engineering Excellence. Built on Expertise and Integrity.",
   pillars: [
-    { icon: "layers", title: "Expertise", text: "Detailed 3D modelling, process simulation and piping development — from plant layout to equipment placement and spacing — so engineers can build safe, operable and maintainable plants." },
-    { icon: "shield", title: "Quality", text: "Designs that meet major industry and client specifications whatever the complexity, following international quality standards and reducing the complexity of refineries and processing facilities." },
-    { icon: "compass", title: "Ethics & Compliance", text: "Clear rules and policies that safeguard the quality of our services, and engineers dedicated to accurate, reliable designs that help plants operate safely." },
-    { icon: "clock", title: "Innovation & Commitment", text: "A culture of timely execution, purposeful innovation and steady commitment to clients — always rethinking how the best results are achieved." },
+    { icon: "layers", title: "Engineering Expertise", text: "Integrated process simulation, 3D plant modelling and piping engineering solutions designed to improve plant efficiency, optimise equipment layouts and support safe, reliable and maintainable industrial operations." },
+    { icon: "shield", title: "Quality Excellence", text: "Precision-driven engineering designs developed in line with applicable international standards and client specifications, ensuring technical accuracy, design consistency and efficient project execution across complex industrial facilities." },
+    { icon: "compass", title: "Ethics & Compliance", text: "Responsible engineering practices guided by professional integrity, applicable industry standards and a commitment to delivering accurate, reliable designs that prioritise operational safety and accountability." },
+    { icon: "clock", title: "Innovation & Commitment", text: "Combining advanced engineering technologies, innovative design methodologies and client-focused collaboration to develop cost-effective industrial solutions while maintaining a commitment to quality and timely project delivery." },
   ],
-  vision: "To deliver design services that comply with international industry standards, and to help create a sustainable living environment through the effective use of advanced digital technologies.",
-  mission: "To equip diverse industries with high-quality, future-ready plant, process and piping design solutions — efficient and cost-effective, built on state-of-the-art design technologies.",
+  whyTitle: "Engineering Beyond Design. Delivering Real Industrial Value.",
+  whyUs: "At Petroplantico, we bring together multidisciplinary engineering expertise, advanced design technologies and practical industry knowledge to solve complex industrial challenges. From new plant development to existing facility optimisation, our integrated process, piping and plant engineering solutions focus on operational efficiency, design reliability and long-term performance.",
+  whyPoints: [
+    "Multidisciplinary engineering capabilities",
+    "Advanced simulation and digital modelling",
+    "Safety and operational reliability",
+    "International engineering standards",
+    "Design optimisation and cost efficiency",
+    "Quality-driven, timely project delivery",
+  ],
+  vision: "To become a trusted industrial engineering design partner, contributing to efficient, reliable and sustainable industrial development through innovation and responsible engineering practices.",
+  mission: "To deliver technically sound and cost-effective process, piping and plant engineering solutions through advanced design technologies, multidisciplinary expertise and a commitment to quality.",
+  approachTitle: "From Concept to Engineering Excellence.",
+  steps: [
+    { title: "Analyse", text: "Assess project requirements and technical objectives." },
+    { title: "Conceptualise", text: "Develop engineering concepts and process flowsheets." },
+    { title: "Design", text: "Create detailed engineering designs and 3D models." },
+    { title: "Validate", text: "Review technical accuracy, safety and design integrity." },
+    { title: "Deliver", text: "Provide coordinated designs and engineering documentation." },
+  ],
+  cta: {
+    title: "Partner with Petroplantico for Your Next Industrial Project",
+    text: "Discover how our integrated industrial engineering capabilities can support your project requirements.",
+    label: "Connect With Our Engineering Team",
+  },
 };
 
 /* ---------------------------------------------------------------- contact (not yet supplied — do not invent) */

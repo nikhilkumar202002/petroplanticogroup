@@ -16,7 +16,7 @@ export default function Advantage() {
   return (
     <section id="advantage" aria-labelledby="advantage-title" className="section-y">
       <div className="container-x">
-        <SectionHead id="advantage-title" label="06 / The Petroplantico Advantage" title={["Built on Expertise.", "Driven by Precision."]} />
+        <SectionHead id="advantage-title" label="03 / The Petroplantico Advantage" title={["Engineering Solutions Built", "Around Industrial Requirements"]} />
 
         <div className="grid gap-4 md:grid-cols-2 lg:auto-rows-[minmax(180px,auto)] lg:grid-cols-12">
           {ADVANTAGES.map((a) =>

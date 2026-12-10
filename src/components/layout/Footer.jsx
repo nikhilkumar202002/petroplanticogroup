@@ -26,7 +26,7 @@ export default function Footer() {
             <Link to="/" aria-label="Petroplantico — home" className="inline-block">
               <img src={`${import.meta.env.BASE_URL}PETROPLANTICO-logo-white.png`} width="871" height="844" alt="" className="h-32 w-auto" />
             </Link>
-            <p className="mt-5">Process design, piping engineering and 3D plant modelling for the process industries.</p>
+            <p className="mt-5">Petroplantico Group is an industrial engineering design company offering process engineering, piping design, 3D plant modelling and distillery automation solutions for process industries.</p>
           </div>
 
           <nav aria-label="Company">

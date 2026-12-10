@@ -1,20 +1,24 @@
 import Icon from "../common/Icon";
 import { ArrowLink, Eyebrow, Img, twoLines } from "../common/ui";
-import { IMAGES, INDUSTRIES } from "../../data/content";
+import { HOME, IMAGES } from "../../data/content";
 
 export default function Industries() {
   return (
     <section id="industries" aria-labelledby="industries-title" className="section-y on-dark overflow-hidden bg-navy text-on-dark">
       <div className="container-x grid items-center gap-10 lg:grid-cols-12 lg:gap-x-6 lg:gap-y-0">
         <div className="@container lg:col-span-6">
-          <Eyebrow light data-reveal="">03 / Industries</Eyebrow>
-          <h2 id="industries-title" className="h2-display whitespace-nowrap text-white" data-reveal="" {...twoLines(["Engineering for a", "World of Industries."])} />
-          <ul className="mt-8 grid grid-cols-2 border-t border-white/14 md:grid-cols-3 lg:grid-cols-2">
-            {INDUSTRIES.map((ind) => (
-              <li key={ind.name} data-reveal="" className="flex items-center gap-3.5 border-b border-white/14 py-5 pr-2 font-head text-[clamp(1rem,0.9rem+0.4vw,1.25rem)] font-semibold text-white">
-                <Icon name={ind.icon} className="size-6 text-accent-soft" />
+          <Eyebrow light data-reveal="">04 / Industry Expertise</Eyebrow>
+          <h2 id="industries-title" className="h2-display whitespace-nowrap text-white" data-reveal="" {...twoLines(["Engineering Design Services", "Across Process Industries"])} />
+          <p className="text-lead mt-5 max-w-[48ch] text-on-dark/85" data-reveal="">
+            We address the distinct engineering requirements of industrial sectors through integrated design and multidisciplinary engineering capabilities.
+          </p>
+          <ul className="mt-8 grid border-t border-white/14 md:grid-cols-2 md:gap-x-8">
+            {HOME.industries.map((ind) => (
+              <li key={ind.id} data-reveal="" className="flex items-start gap-3.5 border-b border-white/14 py-5 pr-2">
+                <Icon name={ind.icon} className="mt-0.5 size-6 flex-none text-accent-soft" />
                 <span>
-                  {ind.name}
+                  <span className="block font-head text-[clamp(1rem,0.9rem+0.3vw,1.125rem)] font-semibold text-white">{ind.name}</span>
+                  <span className="mt-1 block text-sm leading-relaxed text-on-dark/75">{ind.text}</span>
                 </span>
               </li>
             ))}
