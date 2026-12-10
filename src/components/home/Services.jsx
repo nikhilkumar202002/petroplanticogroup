@@ -4,12 +4,6 @@ import { ArrowLink, Img, SectionHead } from "../common/ui";
 import { HOME, SERVICES } from "../../data/content";
 import { arrowKeyHandler, useIsDesktop } from "../../hooks";
 
-/* Homepage order: Distillery Automation first, then the rest in their usual order. */
-const ORDERED = [
-  ...SERVICES.filter((s) => s.slug === "distillery-automation"),
-  ...SERVICES.filter((s) => s.slug !== "distillery-automation"),
-];
-
 /**
  * Desktop (≥1024px): four horizontal panels, the active one expands.
  * Mobile/tablet: accordion (the open panel can also be closed).
@@ -35,7 +29,7 @@ export default function Services() {
         />
 
         <div className="border-t border-line lg:flex lg:h-[clamp(520px,40vw,580px)] lg:border lg:bg-white">
-          {ORDERED.map((s, i) => {
+          {SERVICES.map((s, i) => {
             const open = current === i;
             const copy = { ...s, ...HOME.services[s.slug] };
             return (

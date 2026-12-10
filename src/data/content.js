@@ -20,7 +20,43 @@ const engineers = { src: `${import.meta.env.BASE_URL}images/engineers-on-site-80
 export const IMAGES = { plant, refinery, model, engineers };
 
 /* ---------------------------------------------------------------- services */
+/* Order matters: Distillery Automation is listed first everywhere. */
 export const SERVICES = [
+  {
+    slug: "distillery-automation",
+    icon: "automation",
+    title: "Distillery Process Automation",
+    short: "PLC, SCADA and MES control.",
+    pending: true,
+    text: "PLC, SCADA and MES control across distillery operations — fully or semi-automated.",
+    items: ["Fermentation control", "Distillation monitoring", "Data logging & traceability", "Bottling automation"],
+    image: { ...plant, alt: "Stainless steel process vessel and columns", position: "88% 40%", sizes: "(min-width: 1024px) 60vw, 150vw" },
+    headerImage: { ...plant, alt: "", position: "85% 40%" },
+    intro: "Advanced control systems that monitor, regulate and optimize every phase of distillery operations.",
+    overview: [
+      "Distillery automation uses advanced control systems — PLCs, SCADA and MES — to monitor, regulate and optimize each phase of the process: raw material handling, fermentation, distillation, bottling and reporting.",
+      "We provide both fully automated and semi-automated solutions. The result is greater efficiency, consistent product quality, lower operating costs and improved safety, for small and large producers alike.",
+    ],
+    capabilities: [
+      "PLC, SCADA and MES integration",
+      "Grain handling and mashing control",
+      "Fermentation temperature and timing control",
+      "Distillation cut-point and ABV monitoring",
+      "Vessel and tank management",
+      "Cleaning and sanitation cycles",
+      "Bottling and packaging automation",
+      "Inventory and recipe management",
+    ],
+    benefits: [
+      { icon: "layers", title: "Process control & consistency", text: "Precise temperature, timing and recipe control maximizes yield and quality and minimizes waste." },
+      { icon: "chart", title: "Real-time monitoring", text: "Operators oversee every phase remotely from touch screens or mobile devices." },
+      { icon: "doc", title: "Data logging & traceability", text: "Production data, inventory and batch details recorded for compliance and quality reporting." },
+      { icon: "clock", title: "Efficiency & productivity", text: "Automated scheduling, cleaning and maintenance reduce downtime and labour." },
+      { icon: "shield", title: "Safety", text: "Integrated sensors detect hazards such as ethanol leaks or pressure build-up." },
+      { icon: "cube", title: "Scalability", text: "Modular solutions for craft or large distilleries, often retrofitted to existing equipment." },
+    ],
+    industries: ["Distilleries", "Ethanol plants", "Craft producers"],
+  },
   {
     slug: "process-design",
     icon: "process",
@@ -119,41 +155,6 @@ export const SERVICES = [
     ],
     industries: ["Oil & Gas", "Chemical", "Petrochemical", "Energy"],
   },
-  {
-    slug: "distillery-automation",
-    icon: "automation",
-    title: "Distillery Process Automation",
-    short: "PLC, SCADA and MES control.",
-    pending: true,
-    text: "PLC, SCADA and MES control across distillery operations — fully or semi-automated.",
-    items: ["Fermentation control", "Distillation monitoring", "Data logging & traceability", "Bottling automation"],
-    image: { ...plant, alt: "Stainless steel process vessel and columns", position: "88% 40%", sizes: "(min-width: 1024px) 60vw, 150vw" },
-    headerImage: { ...plant, alt: "", position: "85% 40%" },
-    intro: "Advanced control systems that monitor, regulate and optimize every phase of distillery operations.",
-    overview: [
-      "Distillery automation uses advanced control systems — PLCs, SCADA and MES — to monitor, regulate and optimize each phase of the process: raw material handling, fermentation, distillation, bottling and reporting.",
-      "We provide both fully automated and semi-automated solutions. The result is greater efficiency, consistent product quality, lower operating costs and improved safety, for small and large producers alike.",
-    ],
-    capabilities: [
-      "PLC, SCADA and MES integration",
-      "Grain handling and mashing control",
-      "Fermentation temperature and timing control",
-      "Distillation cut-point and ABV monitoring",
-      "Vessel and tank management",
-      "Cleaning and sanitation cycles",
-      "Bottling and packaging automation",
-      "Inventory and recipe management",
-    ],
-    benefits: [
-      { icon: "layers", title: "Process control & consistency", text: "Precise temperature, timing and recipe control maximizes yield and quality and minimizes waste." },
-      { icon: "chart", title: "Real-time monitoring", text: "Operators oversee every phase remotely from touch screens or mobile devices." },
-      { icon: "doc", title: "Data logging & traceability", text: "Production data, inventory and batch details recorded for compliance and quality reporting." },
-      { icon: "clock", title: "Efficiency & productivity", text: "Automated scheduling, cleaning and maintenance reduce downtime and labour." },
-      { icon: "shield", title: "Safety", text: "Integrated sensors detect hazards such as ethanol leaks or pressure build-up." },
-      { icon: "cube", title: "Scalability", text: "Modular solutions for craft or large distilleries, often retrofitted to existing equipment." },
-    ],
-    industries: ["Distilleries", "Ethanol plants", "Craft producers"],
-  },
 ];
 
 export const serviceBySlug = (slug) => SERVICES.find((s) => s.slug === slug);
@@ -196,6 +197,62 @@ export const ADVANTAGES = [
   { key: "client", icon: "shield", title: "Safety and Reliability", text: "Practical design solutions that consider operational safety, accessibility and maintainability." },
   { key: "schedule", icon: "handshake", title: "Client-Centric Approach", text: "Engineering solutions aligned with each project's technical, operational and commercial requirements." },
 ];
+
+/* ---------------------------------------------------------------- services page copy
+   Wording for the /services overview only; detail pages keep using SERVICES. */
+export const SERVICES_PAGE = {
+  title: "Integrated Engineering Design Services for Industrial Plants",
+  intro: "Comprehensive engineering capabilities covering process development, piping systems, digital plant design and industrial automation.",
+  introTitle: "Engineering Solutions Across the Plant Development Lifecycle",
+  introText: [
+    "Petroplantico Group provides multidisciplinary industrial engineering services to support new plant development, facility expansion and existing process optimisation.",
+    "Our integrated design approach brings together process engineering, industrial piping systems and detailed plant modelling to address complex technical requirements.",
+    "Using advanced engineering methodologies and digital design technologies, we develop solutions focused on efficiency, reliability, design coordination and practical project execution.",
+  ],
+  services: {
+    "distillery-automation": {
+      title: "Distillery Automation Solutions",
+      text: [
+        "Petroplantico Group provides integrated distillery automation and engineering solutions focused on improving operational efficiency, process consistency and industrial plant performance. Our engineering approach combines process design principles with automation requirements to support the effective coordination of distillery equipment and production systems.",
+        "By evaluating process requirements, operating conditions and equipment interactions, we develop engineering approaches aligned with the technical objectives of distillery facilities. Our solutions focus on supporting process monitoring, operational visibility, resource efficiency and consistent production conditions.",
+        "We address the engineering and automation requirements of new distillery projects as well as opportunities for improving existing facilities. Through an integrated approach to process engineering and industrial automation, we aim to support reliable, maintainable and efficient distillery operations.",
+      ],
+      cta: "View Distillery Automation Services",
+    },
+    "process-design": {
+      title: "Process Design Engineering Services",
+      text: [
+        "Petroplantico Group provides comprehensive process design engineering services for chemical, petrochemical, oil & gas and industrial processing facilities, supporting projects from conceptual development to detailed engineering and construction documentation. Using advanced chemical process simulation technologies, we develop efficient process designs for unit operations such as separation, crystallisation, evaporation and integrated chemical production processes.",
+        "Our engineering capabilities encompass thermodynamic analysis, physical property evaluation, reaction kinetics and process equipment modelling to support informed technical decisions. We develop conceptual process flowsheets and evaluate process alternatives with consideration for capital expenditure, operating costs and production efficiency.",
+        "Our process engineering solutions support both new plant development and the optimisation of existing facilities through systematic process evaluation and troubleshooting. By integrating process engineering with equipment design, piping systems and plant layouts, we develop practical, reliable and maintainable solutions aligned with project-specific requirements.",
+      ],
+      cta: "View Process Design Services",
+    },
+    "piping-design": {
+      title: "Piping Design and Engineering Services",
+      text: [
+        "Petroplantico Group delivers integrated piping design and engineering services for chemical, petrochemical, pharmaceutical, oil & gas, refinery and power sector projects. Our engineering capabilities cover complex process piping and utility systems, including water, steam, instrument air and plant air networks, with consideration for operational safety, reliability and efficiency.",
+        "Utilising advanced design and modelling technologies, we develop detailed 3D piping models, optimised piping layouts, isometric drawings and piping plan drawings to support coordinated fabrication and installation. Our engineering scope also includes piping stress analysis, underground piping design and the preparation of piping-related specifications and technical documentation.",
+        "Each piping system is developed with consideration for applicable international engineering codes, equipment connectivity, operating conditions, accessibility and maintenance requirements. Through coordinated engineering and design optimisation, we help minimise potential construction conflicts, reduce avoidable rework and support cost-effective project execution.",
+      ],
+      cta: "View Piping Design Services",
+    },
+    "3d-plant-design": {
+      title: "3D Plant Design Services",
+      text: [
+        "Petroplantico Group provides advanced 3D plant design and modelling services for chemical, petrochemical, oil & gas, power and industrial processing facilities. Using digital engineering and advanced modelling technologies, we develop detailed plant models that integrate process equipment, piping systems, structural interfaces and facility layouts within a coordinated design environment.",
+        "Our expertise extends to the detailed 3D modelling of industrial equipment, including reactors, evaporators and condensers, based on project-specific technical and operational requirements. Through systematic equipment positioning, spacing evaluation, plant layout optimisation and clash detection, we identify potential design conflicts during the engineering stage.",
+        "Our digital plant models support multidisciplinary engineering coordination while improving project visualisation, construction planning and the accessibility of equipment for operation and maintenance. By identifying engineering inconsistencies before fabrication and installation, our 3D plant design solutions help reduce avoidable rework, optimise project costs and support efficient industrial plant development.",
+      ],
+      cta: "View 3D Plant Design Services",
+    },
+  },
+  cta: {
+    title: "Find the Right Engineering Solution for Your Project",
+    text: "Share your technical requirements with Petroplantico to explore an engineering approach tailored to your industrial facility.",
+    label: "Request an Engineering Consultation",
+  },
+};
 
 /* ---------------------------------------------------------------- homepage copy
    Homepage-only wording. Shared data (SERVICES, INDUSTRIES, STEPS) stays as-is

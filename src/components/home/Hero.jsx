@@ -41,7 +41,8 @@ export default function Hero() {
 
       <div className="container-x @container pb-10 pt-[calc(var(--header-h)+64px)] md:pb-[72px] lg:pb-24">
         <Eyebrow light className="mb-6 animate-fade-up whitespace-nowrap max-xs:text-[10px] max-xs:tracking-[0.1em] max-xs:before:hidden" style={delay(0.05)}>Integrated Engineering &amp; Design Solutions</Eyebrow>
-        <h1 id="hero-title" className="whitespace-nowrap font-head text-[min(clamp(1.25rem,1rem+3.6vw,4.5rem),var(--fit))] font-bold leading-[1.06] tracking-[-0.03em]" style={{ "--fit": "4.24cqi" }}>
+        {/* Mobile/tablet: larger text that wraps. Desktop: exactly two lines, sized to fit. */}
+        <h1 id="hero-title" className="font-head text-[clamp(1.875rem,1.2rem+3vw,2.75rem)] font-bold leading-[1.1] tracking-[-0.03em] lg:whitespace-nowrap lg:text-[min(clamp(1.25rem,1rem+3.6vw,4.5rem),var(--fit))] lg:leading-[1.06]" style={{ "--fit": "4.24cqi" }}>
           <span className="block overflow-hidden pb-[0.06em]">
             <span className="inline-block animate-rise" style={delay(0.15)}>Industrial Engineering Design Services</span>
           </span>
