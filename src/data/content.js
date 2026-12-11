@@ -38,7 +38,7 @@ export const SERVICES = [
     items: ["Fermentation control", "Distillation monitoring", "Data logging & traceability", "Bottling automation"],
     image: { ...plant, alt: "Stainless steel process vessel and columns", position: "88% 40%", sizes: "(min-width: 1024px) 60vw, 150vw" },
     headerImage: { ...plant, alt: "", position: "85% 40%" },
-    intro: "Advanced control systems that monitor, regulate and optimize every phase of distillery operations.",
+    intro: "Integrated automation and process engineering solutions designed to monitor, regulate and optimise distillery operations for improved productivity, process consistency and operational reliability.",
     overview: [
       "Distillery automation uses advanced control systems — PLCs, SCADA and MES — to monitor, regulate and optimize each phase of the process: raw material handling, fermentation, distillation, bottling and reporting.",
       "We provide both fully automated and semi-automated solutions. The result is greater efficiency, consistent product quality, lower operating costs and improved safety, for small and large producers alike.",
@@ -72,7 +72,7 @@ export const SERVICES = [
     items: ["Process simulation", "Conceptual flowsheets", "Equipment modelling", "Process optimization"],
     image: { ...svcProcess, alt: "Engineering workstation showing process flow diagrams and a 3D plant model, with a process plant behind", position: "50% 62%", sizes: "(min-width: 1024px) 34vw, 92vw" },
     headerImage: { ...svcProcess, alt: "", position: "50% 30%" },
-    intro: "A full spectrum of process engineering — from concept to definitive design and documentation for construction.",
+    intro: "Advanced process design and engineering solutions integrating chemical process simulation, equipment modelling and process optimisation to support efficient, reliable and economically viable industrial operations.",
     overview: [
       "Process design establishes the precise sequence of chemical processes that keeps a plant running smoothly. Our process engineering helps clients improve operational efficiency and optimize capital expenditure, for new plants and for revamps of existing ones.",
       "Work typically begins by characterizing the process feed. Our designers then develop a conceptual flowsheet and assign capital and operating costs, taking the project from concept through definitive design to construction documents.",
@@ -357,3 +357,197 @@ export const CONTACT_EMAILS = [
   "eldhose@petroplantico.com",
   "accounts@petroplantico.com",
 ];
+
+/* ---------------------------------------------------------------- distillery automation page
+   Full copy for /services/distillery-automation (rendered by ServiceLongPage). */
+export const DISTILLERY = {
+  title: "Distillery Process Automation",
+  intro: "Integrated automation and process engineering solutions designed to monitor, regulate and optimise distillery operations for improved productivity, process consistency and operational reliability.",
+  heroCta: "Discuss Your Automation Requirements",
+  coverageTitle: "Automation coverage",
+  areasLabel: "Process Coverage",
+  controlsLabel: "Control Technologies",
+  overviewTitle: "Integrated Automation Solutions for Modern Distillery Plants",
+  overview: [
+    "Modern distillery operations require precise process control, efficient resource utilisation and consistent production performance. From raw material preparation and fermentation to distillation and utility management, every stage of the production process demands effective coordination between equipment, instrumentation and control systems.",
+    "Petroplantico Group brings an integrated engineering approach to distillery process automation, combining process engineering, plant design and automation considerations to address complex operational requirements.",
+    "Our approach focuses on understanding process behaviour, identifying operational challenges and developing engineering solutions aligned with plant capacity, production objectives and technical specifications. Whether developing a new distillery or modernising an existing facility, effective automation can support improved process visibility, reduced operational variations and efficient plant performance.",
+  ],
+  areasTitle: "End-to-End Distillery Process Automation",
+  areasIntro: [
+    "Distillery automation involves integrating multiple production stages within a coordinated control environment. Effective process monitoring and control enable plant operators to maintain consistent operating conditions, identify deviations and make informed operational decisions.",
+    "Depending on the plant configuration and project requirements, distillery process automation can address the following areas.",
+  ],
+  areas: [
+    { icon: "silo", title: "Raw Material Handling and Preparation", text: "Efficient raw material preparation is essential for maintaining consistent downstream production. Automation can support material transfer, feed measurement, equipment sequencing and preparation processes. Coordinated control of material handling systems helps maintain production continuity, reduce unnecessary manual intervention and improve process consistency." },
+    { icon: "ferment", title: "Fermentation Process Automation", text: "Fermentation requires careful monitoring of biological and process conditions to maintain production efficiency. Automated monitoring of temperature, pH, feed flow and other relevant process parameters helps operators identify variations and maintain stable operating conditions. Process engineering and automation can work together to improve fermentation consistency and support efficient production management." },
+    { icon: "column", title: "Distillation Process Control", text: "Distillation is a critical stage that influences product quality, recovery efficiency and energy consumption. Integrated process control systems can monitor and regulate temperature, pressure, liquid levels, steam consumption and flow rates. Effective coordination of distillation equipment and control parameters supports stable operation, consistent product characteristics and efficient resource utilisation." },
+    { icon: "drop", title: "Evaporation and Utility Automation", text: "Utility systems play an important role in overall distillery performance. Automation of steam distribution, cooling water circulation, pumping systems and evaporation processes can improve operational coordination. Monitoring utility consumption alongside production data helps identify opportunities for energy optimisation and more efficient plant operation." },
+    { icon: "tank", title: "Storage and Material Transfer Automation", text: "Automated monitoring of storage tanks, liquid levels, pumps and transfer systems supports effective inventory visibility and material movement. Coordinated equipment operation and appropriate control interlocks can help reduce operational errors and support safer handling across production and storage areas." },
+  ],
+  controlsTitle: "Advanced Control Systems for Distillery Automation",
+  controlsIntro: "An effective distillery automation strategy requires suitable control technologies that align with process complexity, plant infrastructure and operational requirements.",
+  controls: [
+    { icon: "automation", title: "PLC-Based Automation", text: "Programmable Logic Controllers (PLCs) support automated equipment operation, process sequencing and control functions. PLC-based automation can coordinate pumps, motors, valves and other field devices according to defined operational requirements." },
+    { icon: "chart", title: "SCADA and Process Visualisation", text: "Supervisory Control and Data Acquisition (SCADA) systems provide centralised visibility into industrial processes. Through graphical interfaces, alarms, historical trends and operational data, SCADA enables plant operators to monitor production conditions and identify process deviations." },
+    { icon: "layers", title: "Distributed Control Systems", text: "Distributed Control Systems (DCS) provide an integrated approach to managing complex industrial processes involving multiple interconnected control loops. These systems are particularly relevant to continuous production environments requiring coordinated monitoring and process regulation." },
+    { icon: "compass", title: "Process Instrumentation and Monitoring", text: "Accurate process measurement forms the foundation of reliable automation. Temperature sensors, pressure transmitters, flow meters, level instruments and analytical devices provide essential operational information for effective process monitoring and control." },
+  ],
+  controlsNote: "The selection of automation technologies should be based on plant requirements, existing infrastructure, system compatibility and long-term operational objectives.",
+  benefitsTitle: "Benefits of Distillery Process Automation",
+  benefits: [
+    { icon: "clock", title: "Improved Production Efficiency", text: "Coordinated process control can reduce operational interruptions, improve equipment utilisation and support consistent production schedules across interconnected plant systems." },
+    { icon: "layers", title: "Consistent Product Quality", text: "Monitoring and regulating critical process parameters helps maintain stable production conditions and reduce variations that may affect final product quality." },
+    { icon: "bolt", title: "Energy and Resource Optimisation", text: "Continuous monitoring of steam, electricity, water and other utilities can help identify inefficient operating conditions and opportunities to reduce avoidable resource consumption." },
+    { icon: "shield", title: "Enhanced Operational Safety", text: "Appropriate alarms, equipment interlocks and process monitoring help operators identify abnormal conditions and respond effectively. Automation should complement the plant's wider process safety measures." },
+    { icon: "handshake", title: "Reduced Manual Intervention", text: "Automated equipment sequencing and routine monitoring can reduce repetitive manual activities, allowing operational teams to focus on process supervision and performance improvement." },
+    { icon: "doc", title: "Data-Driven Operational Decisions", text: "Historical process data, production trends and performance reports provide valuable insights for troubleshooting, maintenance planning and continuous process optimisation." },
+  ],
+  integratedTitle: "Integrated Engineering for New and Existing Distilleries",
+  integratedIntro: "Petroplantico Group approaches distillery automation as part of a wider industrial engineering framework. Effective automation requires a clear understanding of process flows, equipment relationships, piping systems and plant infrastructure.",
+  integratedCases: [
+    { title: "New distillery projects", text: "For new distillery projects, integrating automation requirements during the engineering design stage can improve coordination between process equipment, control systems and plant layouts." },
+    { title: "Existing facilities", text: "For existing facilities, evaluating current processes and operational limitations can help identify opportunities for control system modernisation, equipment integration and process performance improvement." },
+  ],
+  integratedClose: "By connecting process engineering with piping design and detailed 3D plant modelling, Petroplantico focuses on developing coordinated engineering solutions that consider operational accessibility, system reliability and long-term maintainability.",
+  approachTitle: "Our Engineering Approach to Distillery Automation",
+  steps: [
+    { title: "Process Assessment", text: "Evaluate existing or proposed production processes, operational requirements, equipment configurations and automation objectives." },
+    { title: "Conceptual Engineering", text: "Identify process control requirements, system interfaces and suitable automation concepts based on project-specific needs." },
+    { title: "Engineering Development", text: "Coordinate process designs, equipment requirements and automation considerations within an integrated engineering framework." },
+    { title: "Design Validation", text: "Evaluate engineering requirements, system compatibility, operational considerations and applicable safety requirements." },
+    { title: "Engineering Documentation", text: "Develop agreed technical documentation to support project implementation, system integration and future operational requirements." },
+  ],
+  applicationsTitle: "Industrial Applications",
+  applicationsIntro: "Distillery process automation is relevant across various alcohol production and industrial processing environments, including:",
+  applications: [
+    "Grain-based distilleries",
+    "Molasses-based distilleries",
+    "Ethanol production plants",
+    "Extra Neutral Alcohol (ENA) manufacturing facilities",
+    "Industrial alcohol production facilities",
+    "Existing distillery expansion and modernisation projects",
+  ],
+  applicationsNote: "Automation requirements vary according to feedstock, production capacity, process technology and facility infrastructure.",
+  whyTitle: "Why Choose Petroplantico for Distillery Process Automation?",
+  why: [
+    "Petroplantico Group combines multidisciplinary engineering capabilities with a practical understanding of industrial process requirements. Our integrated approach connects process development, equipment modelling, industrial piping engineering and digital plant design with automation considerations.",
+    "We focus on developing engineering solutions aligned with client specifications, operational efficiency, design reliability and project economics. Through coordinated engineering and technology-driven design, Petroplantico aims to support efficient, maintainable and future-ready industrial facilities.",
+  ],
+  cta: {
+    title: "Engineer a More Efficient Distillery with Petroplantico",
+    text: "Whether you are establishing a new distillery, expanding production capacity or optimising an existing plant, Petroplantico Group can help you explore engineering and automation solutions aligned with your technical and operational requirements. Connect with our engineering team to discuss your next distillery automation project.",
+    eyebrow: "Your Next Distillery Project",
+    label: "Discuss Your Project",
+  },
+};
+
+/* ---------------------------------------------------------------- process design page
+   Full copy for /services/process-design (rendered by ServiceLongPage). */
+export const PROCESS_DESIGN = {
+  title: "Process Design and Engineering",
+  intro: "Advanced process design and engineering solutions integrating chemical process simulation, equipment modelling and process optimisation to support efficient, reliable and economically viable industrial operations.",
+  heroCta: "Discuss Your Engineering Requirements",
+  overviewTitle: "Integrated Process Engineering Solutions for Industrial Plants",
+  overview: [
+    "Effective process design is fundamental to the development of efficient, safe and commercially viable industrial facilities. From initial process concepts to detailed engineering documentation, every stage requires a comprehensive understanding of process behaviour, equipment requirements, operating conditions and production objectives.",
+    "Petroplantico Group provides integrated process design and engineering services for chemical, petrochemical, oil & gas, power and other process-driven industries. By combining engineering expertise with advanced chemical process simulation and modelling technologies, we develop practical solutions that address complex industrial requirements.",
+    "Our approach supports the development of new manufacturing facilities, expansion of existing plants and optimisation of industrial processes. We focus on developing technically sound process designs that consider production efficiency, resource utilisation, operational reliability and project economics.",
+  ],
+  coverageTitle: "Engineering capabilities",
+  areasLabel: "Our Services",
+  areasTitle: "Comprehensive Process Design and Engineering Services",
+  areasIntro: [
+    "Petroplantico offers multidisciplinary process engineering capabilities that support industrial projects from conceptual development to detailed design and engineering documentation.",
+  ],
+  areas: [
+    { icon: "chart", title: "Chemical Process Simulation", text: [
+      "Chemical process simulation enables engineers to evaluate complex industrial processes within a digital environment before implementation. By modelling process behaviour under different operating conditions, we support the assessment of process performance, equipment requirements and alternative design configurations.",
+      "Simulation-led engineering helps identify potential process limitations, evaluate operating parameters and support informed technical decisions during plant development and optimisation.",
+    ] },
+    { icon: "piping", title: "Conceptual Process Design and Flowsheet Development", text: [
+      "Conceptual process design establishes the engineering foundation for industrial production systems. Our approach involves understanding feed material characteristics, production requirements and process objectives to develop functional process flowsheets.",
+      "These flowsheets define the sequence of unit operations, equipment interactions and material movement throughout the production process. Evaluating alternative process configurations during conceptual development helps identify practical engineering solutions aligned with capital investment and operational requirements.",
+    ] },
+    { icon: "drop", title: "Thermodynamic and Physical Property Evaluation", text: [
+      "Understanding the thermodynamic behaviour and physical properties of process materials is essential for accurate chemical process design.",
+      "Our engineering approach incorporates the evaluation of material properties, phase behaviour, temperature and pressure conditions, and their influence on industrial processes. These assessments support process simulation, equipment modelling and the development of suitable operating conditions for complex chemical processing systems.",
+    ] },
+    { icon: "flask", title: "Reaction Kinetics and Process Development", text: [
+      "Chemical reaction behaviour directly influences process efficiency, equipment requirements and production performance. Reaction kinetics evaluation helps engineers understand how process conditions affect reaction rates and overall system behaviour.",
+      "By incorporating reaction-related considerations into process design, Petroplantico supports the development and evaluation of chemical production processes based on project-specific technical requirements.",
+    ] },
+    { icon: "cube", title: "Process Equipment Modelling", text: [
+      "Accurate process equipment modelling is essential for evaluating equipment performance and ensuring effective integration within industrial production systems.",
+      "Our capabilities cover the modelling of industrial process equipment, including reactors, evaporators, condensers and associated processing systems. Through engineering analysis and digital modelling, we evaluate equipment behaviour, operating requirements and interactions within the wider process environment.",
+    ] },
+    { icon: "compass", title: "Process Optimisation and Troubleshooting", text: [
+      "Existing industrial facilities may experience operational inefficiencies, production limitations and process-related challenges that affect overall plant performance.",
+      "Petroplantico's process optimisation approach focuses on evaluating existing operating conditions, identifying potential inefficiencies and exploring practical engineering improvements. Through process simulation and technical analysis, we support troubleshooting, capacity improvement assessments and more efficient resource utilisation.",
+    ] },
+  ],
+  controlsLabel: "Unit Operations",
+  controlsTitle: "Engineering Solutions for Industrial Unit Operations",
+  controlsIntro: "Industrial manufacturing processes involve multiple interconnected unit operations that require effective engineering design and coordination. Our process engineering capabilities address a range of industrial applications, including:",
+  controls: [
+    { icon: "layers", title: "Separation Processes", text: "Engineering evaluation and process design for separating components within chemical mixtures based on relevant physical and chemical properties." },
+    { icon: "tank", title: "Evaporation Systems", text: "Process design and equipment modelling for evaporation operations involving concentration, solvent removal and thermal processing requirements." },
+    { icon: "cube", title: "Crystallisation Processes", text: "Engineering solutions considering operating conditions, material properties and process requirements associated with crystal formation and product recovery." },
+    { icon: "drop", title: "Condensation Systems", text: "Process engineering and equipment modelling for condensation operations, with consideration for thermal performance and operating conditions." },
+    { icon: "flask", title: "Chemical Reaction Processes", text: "Development and evaluation of chemical reaction systems based on feed characteristics, reaction behaviour and production objectives." },
+  ],
+  benefitsTitle: "Benefits of Advanced Process Design and Engineering",
+  benefits: [
+    { icon: "chart", title: "Improved Process Efficiency", text: "Simulation-led engineering helps identify opportunities to improve process performance, optimise operating conditions and support efficient production." },
+    { icon: "coin", title: "Optimised Capital Expenditure", text: "Evaluating process alternatives and equipment requirements during the design stage supports informed investment decisions and cost-conscious plant development." },
+    { icon: "bolt", title: "Reduced Operating Costs", text: "Process optimisation can help identify opportunities to improve energy utilisation, reduce material losses and address operational inefficiencies." },
+    { icon: "layers", title: "Enhanced Plant Reliability", text: "Coordinated process designs consider equipment performance, operational requirements and system interactions to support reliable industrial operations." },
+    { icon: "clock", title: "Reduced Engineering Rework", text: "Evaluating process behaviour and technical requirements during the design stage helps identify potential inconsistencies before construction and implementation." },
+    { icon: "shield", title: "Improved Operational Safety", text: "Engineering designs developed with consideration for operating conditions, process limitations and applicable technical standards support safer and more maintainable industrial facilities." },
+  ],
+  integratedTitle: "Process Engineering for New and Existing Industrial Plants",
+  integratedIntro: "Petroplantico Group provides process engineering solutions addressing the requirements of both new plant development and existing facility optimisation.",
+  integratedCases: [
+    { title: "Greenfield projects", text: "For greenfield industrial projects, our approach focuses on conceptual process development, flowsheet evaluation, equipment modelling and coordination with other engineering disciplines." },
+    { title: "Brownfield projects", text: "For brownfield projects, process simulation and engineering assessments can help identify opportunities to improve existing production systems, evaluate capacity expansion and address operational challenges." },
+  ],
+  integratedClose: "By integrating process engineering with industrial piping design and detailed 3D plant modelling, we support coordinated engineering development that considers construction, operation and long-term maintenance requirements.",
+  approachTitle: "Our Process Design and Engineering Approach",
+  steps: [
+    { title: "Process Assessment", text: "Evaluate feed characteristics, production objectives, operating conditions and project-specific technical requirements." },
+    { title: "Conceptual Engineering", text: "Develop preliminary process flowsheets and evaluate alternative process configurations." },
+    { title: "Simulation and Modelling", text: "Analyse process behaviour, equipment performance and relevant operating parameters using advanced engineering technologies." },
+    { title: "Design Optimisation", text: "Evaluate process efficiency, equipment integration, reliability and capital and operating cost considerations." },
+    { title: "Detailed Engineering and Documentation", text: "Develop coordinated engineering designs and technical documentation aligned with the agreed project scope and implementation requirements." },
+  ],
+  applicationsTitle: "Industries We Serve",
+  applicationsIntro: "Our process design and engineering capabilities support a range of industrial sectors, including:",
+  applications: [
+    "Chemical manufacturing plants",
+    "Petrochemical processing facilities",
+    "Oil & gas processing facilities",
+    "Refineries",
+    "Power and energy facilities",
+    "Pharmaceutical manufacturing plants",
+    "Industrial process and manufacturing facilities",
+  ],
+  applicationsNote: "Each engineering solution is developed around the specific production requirements, operating conditions and technical objectives of the industrial facility.",
+  whyTitle: "Why Choose Petroplantico for Process Design and Engineering?",
+  why: [
+    "Petroplantico Group combines multidisciplinary engineering expertise, advanced process simulation technologies and practical industrial knowledge to address complex process design requirements.",
+    "Our integrated engineering approach connects process development, equipment modelling, piping engineering and digital plant design, supporting effective coordination throughout the engineering lifecycle.",
+    "With a focus on technical accuracy, operational efficiency, cost optimisation and project-specific requirements, we develop practical engineering solutions that support reliable industrial plant development and long-term operational performance.",
+  ],
+  cta: {
+    eyebrow: "Your Next Process Project",
+    title: "Build Efficiency into Your Industrial Processes",
+    text: "Whether you are developing a new chemical production facility, expanding an existing processing plant or looking to improve operational efficiency, Petroplantico Group provides integrated engineering solutions aligned with your technical and commercial objectives. Connect with our engineering team to discuss your process design, simulation and plant optimisation requirements.",
+    label: "Discuss Your Process Engineering Project",
+  },
+};
+
+/* Services that use the long-form detail layout, keyed by slug. */
+export const SERVICE_PAGES = {
+  "distillery-automation": DISTILLERY,
+  "process-design": PROCESS_DESIGN,
+};

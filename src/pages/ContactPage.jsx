@@ -11,8 +11,8 @@ export default function ContactPage() {
   return (
     <>
       <PageHeader
-        title="Let's Engineer What's Next."
-        intro="Do you have an upcoming project? Tell us about it — we'll help you find the right design solution."
+        title="Your Next Engineering Project Starts Here."
+        intro="Planning a new industrial facility or optimising an existing plant? Let’s explore the right engineering solutions for your requirements."
         image={{ ...IMAGES.refinery, position: "70% 50%" }}
         crumbs={[{ label: "Contact" }]}
       />
@@ -21,8 +21,8 @@ export default function ContactPage() {
         <div className="container-x grid gap-12 lg:grid-cols-12 lg:gap-x-6">
           <div className="lg:col-span-5">
             <Eyebrow>Get in Touch</Eyebrow>
-            <h2 id="contact-title" className="h2-display mb-6">Talk to our engineering team.</h2>
-            <p className="text-lead mb-10 text-muted">Share your requirements using the form and our team will get back to you to discuss the next steps.</p>
+            <h2 id="contact-title" className="h2-display mb-6">Let's Discuss Your Engineering Needs.</h2>
+            <p className="text-lead mb-10 text-muted">Share your project requirements with our engineering team, and we’ll connect with you to explore tailored solutions and the next steps.</p>
 
             <ul aria-label="Email addresses" className="grid gap-px overflow-hidden border border-line bg-line">
               {CONTACT_EMAILS.map((email) => (

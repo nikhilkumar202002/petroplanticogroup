@@ -4,15 +4,17 @@ import ProcessFlow from "../components/shared/ProcessFlow";
 import CtaBand from "../components/shared/CtaBand";
 import Icon from "../components/common/Icon";
 import { ArrowButton, Eyebrow, SectionHead } from "../components/common/ui";
-import { SERVICES, serviceBySlug } from "../data/content";
+import { SERVICES, SERVICE_PAGES, serviceBySlug } from "../data/content";
 import { usePageMeta } from "../hooks";
 import NotFoundPage from "./NotFoundPage";
+import ServiceLongPage from "./ServiceLongPage";
 
 export default function ServiceDetailPage() {
   const { slug } = useParams();
   const service = serviceBySlug(slug);
   usePageMeta(service ? service.title : "Page not found", service?.intro);
   if (!service) return <NotFoundPage />;
+  if (SERVICE_PAGES[slug]) return <ServiceLongPage service={service} page={SERVICE_PAGES[slug]} />;
 
   const others = SERVICES.filter((s) => s.slug !== slug);
 
