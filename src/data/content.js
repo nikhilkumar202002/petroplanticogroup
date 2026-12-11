@@ -1,6 +1,3 @@
-/* Site content. Copy is condensed from the company documents
-   ("Chemstruct - revised.docx" and "Automation of Distillery Processes.docx").
-   Items marked `pending: true` need client confirmation (see README). */
 
 export const NAV = [
   { id: "home", label: "Home", to: "/" },
@@ -11,7 +8,6 @@ export const NAV = [
   { id: "contact", label: "Contact", to: "/contact" },
 ];
 
-/* ---------------------------------------------------------------- images */
 const plant = { src: `${import.meta.env.BASE_URL}images/process-plant-800.webp`, srcSet: `${import.meta.env.BASE_URL}images/process-plant-800.webp 800w, ${import.meta.env.BASE_URL}images/process-plant-1448.webp 1448w`, width: 1448, height: 1060 };
 const refinery = { src: `${import.meta.env.BASE_URL}images/hero-refinery-1200.webp`, srcSet: `${import.meta.env.BASE_URL}images/hero-refinery-1200.webp 1200w, ${import.meta.env.BASE_URL}images/hero-refinery-1920.webp 1920w`, width: 1920, height: 892 };
 const model = { src: `${import.meta.env.BASE_URL}images/3d-plant-model-800.webp`, srcSet: `${import.meta.env.BASE_URL}images/3d-plant-model-800.webp 800w, ${import.meta.env.BASE_URL}images/3d-plant-model-1600.webp 1600w`, width: 1600, height: 1100 };
@@ -19,14 +15,11 @@ const engineers = { src: `${import.meta.env.BASE_URL}images/engineers-on-site-80
 
 export const IMAGES = { plant, refinery, model, engineers };
 
-/* Service images (square 1254×1254 originals in public/services/) */
 const svc = (name) => ({ src: `${import.meta.env.BASE_URL}images/service-${name}-800.webp`, srcSet: `${import.meta.env.BASE_URL}images/service-${name}-800.webp 800w, ${import.meta.env.BASE_URL}images/service-${name}-1254.webp 1254w`, width: 1254, height: 1254 });
 const svcProcess = svc("process-design");
 const svcPiping = svc("piping-design");
 const svc3d = svc("3d-plant-design");
 
-/* ---------------------------------------------------------------- services */
-/* Order matters: Distillery Automation is listed first everywhere. */
 export const SERVICES = [
   {
     slug: "distillery-automation",
@@ -546,10 +539,227 @@ export const PROCESS_DESIGN = {
   },
 };
 
+/* ---------------------------------------------------------------- piping design page
+   Full copy for /services/piping-design (rendered by ServiceLongPage). */
+export const PIPING_DESIGN = {
+  title: "Piping Design and Engineering",
+  intro: "Precision-engineered industrial piping solutions that connect complex process systems, improve operational reliability and support safe, efficient plant performance.",
+  heroCta: "Explore Our Piping Expertise",
+  overviewTitle: "Integrated Piping Engineering Solutions for Industrial Facilities",
+  overview: [
+    "Piping systems form the backbone of industrial processing facilities, connecting equipment, production units and utility infrastructure to enable the efficient movement of process materials. A well-engineered piping system is essential for maintaining operational safety, production continuity and long-term plant performance.",
+    "Petroplantico Group provides comprehensive piping design and engineering services for chemical, petrochemical, oil & gas, refinery, pharmaceutical and power industries. Our engineering approach combines advanced design technologies with practical knowledge of industrial processes to develop reliable and coordinated piping systems.",
+    "From preliminary piping layouts to detailed 3D models and technical drawings, we address the engineering requirements of both new industrial facilities and existing plant modifications. Our solutions consider operating conditions, equipment connectivity, spatial constraints, applicable engineering standards and maintenance requirements.",
+  ],
+  coverageTitle: "Engineering capabilities",
+  areasLabel: "Our Services",
+  areasTitle: "Comprehensive Piping Design and Engineering Services",
+  areasIntro: [
+    "Petroplantico brings together multidisciplinary engineering capabilities to develop industrial piping systems aligned with project-specific technical, operational and commercial requirements.",
+  ],
+  areas: [
+    { icon: "cube", title: "3D Piping Modelling", text: [
+      "Advanced 3D piping modelling enables engineering teams to visualise complex piping networks within the overall plant environment. By creating detailed digital representations of piping systems, equipment connections and associated components, we support effective spatial coordination and design development.",
+      "Our modelling approach helps identify potential physical conflicts, improve piping arrangements and reduce avoidable modifications during fabrication and installation.",
+    ] },
+    { icon: "piping", title: "Plant Layout and Piping Design", text: [
+      "Effective plant layout design requires careful coordination between process equipment, piping routes, structural interfaces and operational access.",
+      "Petroplantico develops piping layouts considering equipment positioning, available space, process requirements and maintenance accessibility. Our engineering approach focuses on creating practical piping arrangements that support efficient material movement, constructability and reliable plant operations.",
+    ] },
+    { icon: "compass", title: "Piping Isometric Drawings", text: [
+      "Piping isometric drawings provide detailed technical representations of individual piping arrangements, supporting fabrication, installation and construction planning.",
+      "Our engineering documentation communicates piping dimensions, component arrangements, connections and routing details based on the approved design. Accurate isometric drawings help improve communication between engineering teams, fabrication contractors and installation personnel.",
+    ] },
+    { icon: "layers", title: "Pipe Spool Design", text: [
+      "Pipe spool design involves developing prefabricated piping sections that can be manufactured and assembled according to project requirements.",
+      "Through coordinated piping models and detailed engineering drawings, we support the development of pipe spool arrangements that consider fabrication requirements, component connectivity and installation conditions. Effective spool planning can contribute to reduced on-site fabrication requirements and improved construction efficiency.",
+    ] },
+    { icon: "chart", title: "Piping Stress Analysis", text: [
+      "Industrial piping systems are subjected to various operating conditions, including temperature variations, pressure changes, equipment movements and mechanical loads.",
+      "Piping stress analysis helps evaluate system behaviour under relevant loading conditions and identify areas requiring engineering attention. These assessments support piping flexibility, equipment protection and system reliability while considering applicable design codes and project specifications.",
+    ] },
+    { icon: "drop", title: "Underground Piping System Design", text: [
+      "Underground piping systems require careful planning to address routing requirements, spatial limitations and interactions with existing plant infrastructure.",
+      "Petroplantico develops underground piping layouts considering process requirements, utility connections, installation conditions and coordination with other engineering disciplines. Our approach focuses on practical design solutions that support reliable subsurface infrastructure and long-term operational requirements.",
+    ] },
+    { icon: "doc", title: "Piping Specifications and Technical Documentation", text: [
+      "Accurate engineering documentation is essential for maintaining design consistency throughout industrial project development.",
+      "Our piping engineering scope includes the preparation of piping plan drawings, technical specifications and design documentation based on project requirements and applicable engineering standards. Coordinated documentation supports effective communication across engineering, procurement, fabrication and construction activities.",
+    ] },
+  ],
+  controlsLabel: "Piping Systems",
+  controlsTitle: "Engineering Solutions for Process and Utility Piping Systems",
+  controlsIntro: "Industrial facilities depend on different piping networks to transport process materials and essential utilities. Each system requires engineering considerations based on material characteristics, operating conditions and functional requirements.",
+  controls: [
+    { icon: "process", title: "Process Piping Systems", text: "Process piping connects equipment and production units involved in industrial manufacturing and chemical processing. Our engineering approach addresses the transfer of liquids and other process materials while considering operating conditions, equipment interfaces and applicable technical requirements." },
+    { icon: "bolt", title: "Utility Piping Systems", text: "Utility piping networks support essential industrial services, including steam, water, plant air and instrument air. Coordinated utility piping design helps maintain reliable service distribution across processing equipment and associated plant infrastructure." },
+    { icon: "silo", title: "Industrial Material Transfer Systems", text: "Industrial piping and transfer systems may accommodate liquids, solids, powders and granular materials, depending on the process application. Engineering considerations include material behaviour, transfer requirements, equipment connectivity and operational reliability." },
+  ],
+  benefitsTitle: "Benefits of Professional Piping Design and Engineering",
+  benefits: [
+    { icon: "shield", title: "Improved Operational Safety", text: "Systematic engineering design considers operating conditions, equipment interfaces, piping loads and applicable technical standards to support safer industrial operations." },
+    { icon: "layers", title: "Enhanced System Reliability", text: "Coordinated piping arrangements and engineering assessments help address potential design limitations and support dependable system performance." },
+    { icon: "cube", title: "Reduced Construction Rework", text: "Detailed 3D piping models and accurate engineering drawings help identify potential design conflicts before fabrication and installation." },
+    { icon: "coin", title: "Optimised Project Costs", text: "Effective piping layouts and coordinated engineering documentation can help reduce avoidable material requirements, design modifications and construction-related expenses." },
+    { icon: "clock", title: "Improved Fabrication and Installation Efficiency", text: "Accurate isometric drawings and pipe spool designs provide essential engineering information for coordinated fabrication and installation activities." },
+    { icon: "handshake", title: "Better Operational Accessibility", text: "Careful consideration of equipment access, piping arrangements and maintenance requirements supports practical plant operation and long-term maintainability." },
+  ],
+  integratedTitle: "Piping Engineering for New and Existing Industrial Plants",
+  integratedIntro: "Petroplantico Group addresses piping engineering requirements across new industrial developments, plant expansions and existing facility modifications.",
+  integratedCases: [
+    { title: "New plant projects", text: "For new plant projects, our engineering approach focuses on developing coordinated piping layouts, detailed digital models and technical documentation aligned with process and equipment requirements." },
+    { title: "Existing facilities", text: "For existing industrial facilities, piping engineering can support system modifications, equipment integration, layout improvements and capacity expansion requirements." },
+  ],
+  integratedClose: "By integrating piping design with process engineering and detailed 3D plant modelling, we develop coordinated engineering solutions that consider the wider operational requirements of industrial facilities.",
+  approachTitle: "Our Piping Design and Engineering Approach",
+  steps: [
+    { title: "Requirement Assessment", text: "Evaluate process requirements, operating conditions, equipment interfaces and project-specific piping specifications." },
+    { title: "Layout Development", text: "Develop preliminary piping routes and system arrangements considering plant layouts and operational requirements." },
+    { title: "Detailed Piping Engineering", text: "Create coordinated 3D piping models, isometric drawings and detailed piping arrangements." },
+    { title: "Design Analysis and Validation", text: "Evaluate piping system behaviour, spatial coordination, design consistency and applicable engineering requirements." },
+    { title: "Technical Documentation", text: "Prepare coordinated piping drawings, specifications and engineering documentation to support fabrication, installation and project execution." },
+  ],
+  applicationsTitle: "Industries We Serve",
+  applicationsIntro: "Our industrial piping design and engineering capabilities address the requirements of diverse processing and manufacturing environments, including:",
+  applications: [
+    "Chemical manufacturing plants",
+    "Petrochemical processing facilities",
+    "Oil & gas facilities",
+    "Industrial refineries",
+    "Pharmaceutical manufacturing plants",
+    "Power and energy facilities",
+    "Water and industrial utility systems",
+    "Offshore industrial projects",
+  ],
+  applicationsNote: "Each piping system is developed around the specific technical, operational and environmental requirements of the project.",
+  whyTitle: "Why Petroplantico for Industrial Piping Engineering?",
+  why: [
+    "At Petroplantico Group, piping engineering goes beyond connecting equipment and developing technical drawings. It requires a comprehensive understanding of process requirements, material transfer, operational conditions and industrial infrastructure.",
+    "Our integrated engineering capabilities combine process design, advanced 3D piping modelling, engineering analysis and detailed plant design to address complex industrial requirements.",
+    "With a focus on technical precision, design coordination, applicable international standards and cost-effective engineering, we develop piping solutions that support efficient project execution and reliable plant performance.",
+  ],
+  cta: {
+    eyebrow: "Precision in Every Connection",
+    title: "Build Your Piping Infrastructure on a Foundation of Precision",
+    text: "Every connection within an industrial plant contributes to its overall performance. Petroplantico brings engineering expertise and advanced design capabilities together to develop piping systems that address today's operational demands and tomorrow's industrial requirements. Build your industrial piping infrastructure on a foundation of precision, reliability and practical engineering.",
+    label: "Request a Piping Design Proposal",
+  },
+};
+
+/* ---------------------------------------------------------------- 3D plant design page
+   Full copy for /services/3d-plant-design (rendered by ServiceLongPage). */
+export const PLANT_DESIGN_3D = {
+  title: "3D Plant Design and Modelling",
+  intro: "Transform complex industrial engineering requirements into coordinated digital plant models with advanced 3D design solutions that enhance accuracy, minimise design conflicts and improve construction readiness.",
+  heroCta: "Explore Our 3D Design Capabilities",
+  overviewTitle: "Engineering Industrial Plants with Digital Precision",
+  overview: [
+    "The success of an industrial facility begins long before construction. Every equipment arrangement, piping connection and spatial requirement must be carefully evaluated to ensure the plant is functional, accessible and efficient.",
+    "Petroplantico Group provides advanced 3D plant design and modelling services for chemical, petrochemical, oil & gas, power and industrial processing facilities. By combining engineering principles with advanced digital modelling technologies, we develop detailed plant designs that bring complex industrial systems into a coordinated digital environment.",
+    "Our approach integrates process equipment, piping networks, structural interfaces and plant layouts to improve engineering accuracy and identify potential design conflicts during project development. From new industrial facilities to existing plant expansions, our solutions support informed decision-making, efficient construction planning and long-term operational performance.",
+  ],
+  coverageTitle: "Engineering capabilities",
+  areasLabel: "Our Services",
+  areasTitle: "Comprehensive 3D Plant Design Services",
+  areasIntro: [
+    "Petroplantico's digital plant engineering capabilities address the spatial, technical and operational requirements of complex industrial facilities.",
+  ],
+  areas: [
+    { icon: "cube", title: "Detailed 3D Plant Modelling", text: [
+      "We develop detailed digital representations of industrial plants, incorporating process equipment, piping systems and associated facility components.",
+      "These models enable engineering teams to visualise the relationship between different plant systems, evaluate design arrangements and coordinate technical requirements within an integrated digital environment. Detailed plant modelling also supports improved communication between engineering teams and project stakeholders.",
+    ] },
+    { icon: "compass", title: "Industrial Plant Layout Design", text: [
+      "An effective plant layout balances process requirements, equipment arrangements, available space and operational accessibility.",
+      "Our plant layout design approach focuses on developing practical facility configurations that support efficient material movement, equipment connectivity and maintenance activities. By evaluating spatial relationships during the design stage, we help optimise available plant space without compromising functional requirements.",
+    ] },
+    { icon: "vessel", title: "Industrial Equipment Modelling", text: [
+      "Accurate equipment modelling is essential for effective plant design and multidisciplinary coordination.",
+      "Petroplantico develops detailed 3D models of industrial process equipment, including reactors, evaporators, condensers and associated processing units. Equipment models are developed based on project-specific dimensions, technical specifications and operational requirements to support accurate positioning and integration within the overall plant design.",
+    ] },
+    { icon: "layers", title: "Equipment Placement and Spacing", text: [
+      "Equipment positioning directly influences process efficiency, piping requirements, operational access and maintenance activities.",
+      "Our engineering approach considers equipment dimensions, connection requirements, available space and accessibility to develop coordinated equipment arrangements. Appropriate spacing between plant components helps support safe movement, maintenance access and practical facility operation.",
+    ] },
+    { icon: "piping", title: "Integrated 3D Piping Modelling", text: [
+      "Piping systems must be coordinated with equipment, structural interfaces and other industrial infrastructure to ensure effective plant integration.",
+      "By incorporating detailed piping models into the wider 3D plant environment, we evaluate routing requirements, equipment connections and spatial constraints. This integrated approach supports coordinated piping arrangements and helps identify potential installation challenges before construction.",
+    ] },
+    { icon: "shield", title: "Clash Detection and Design Coordination", text: [
+      "Physical conflicts between piping systems, equipment and structural components can result in costly design modifications and construction delays.",
+      "Through systematic clash detection and digital design reviews, potential spatial conflicts can be identified and addressed during engineering development. Early identification of these issues supports improved design coordination, reduces avoidable rework and contributes to more efficient project execution.",
+    ] },
+    { icon: "chart", title: "Plant Layout Optimisation", text: [
+      "Industrial facilities require layouts that balance production needs with space utilisation, accessibility and project economics.",
+      "Our plant layout optimisation approach evaluates equipment arrangements, piping routes and spatial relationships to identify practical design improvements. These assessments support the development of functional industrial environments aligned with project-specific operational requirements.",
+    ] },
+  ],
+  controlsLabel: "Equipment Modelling",
+  controlsTitle: "3D Modelling for Industrial Process Equipment",
+  controlsIntro: "Petroplantico's 3D equipment modelling capabilities support the integration of essential processing units within complex industrial facilities.",
+  controls: [
+    { icon: "flask", title: "Reactors", text: "Detailed reactor models support equipment positioning, piping connectivity and coordination with surrounding plant components." },
+    { icon: "tank", title: "Evaporators", text: "Digital modelling of evaporation equipment considers spatial requirements, equipment interfaces and integration with associated process systems." },
+    { icon: "drop", title: "Condensers", text: "Accurate condenser models support effective equipment arrangements, piping connections and operational accessibility." },
+    { icon: "column", title: "Associated Process Equipment", text: "Project-specific equipment modelling helps establish coordinated relationships between processing units, utility systems and plant infrastructure." },
+  ],
+  controlsNote: "By incorporating equipment models into a unified digital plant environment, engineering teams can better evaluate facility arrangements before physical implementation.",
+  benefitsTitle: "The Business Benefits of 3D Plant Design",
+  benefits: [
+    { icon: "cube", title: "Identify Design Challenges Before Construction", text: "Digital plant models enable engineering teams to evaluate complex spatial relationships and identify potential conflicts during the design stage, when modifications are generally easier to manage." },
+    { icon: "clock", title: "Reduce Avoidable Engineering and Construction Rework", text: "Early design coordination helps minimise inconsistencies between engineering disciplines, reducing the likelihood of unnecessary modifications during fabrication and installation." },
+    { icon: "coin", title: "Improve Project Cost Efficiency", text: "Optimised equipment arrangements, coordinated piping routes and effective space utilisation can contribute to reduced avoidable project expenses and more informed investment decisions." },
+    { icon: "doc", title: "Enhance Construction Planning", text: "Detailed digital models provide a clearer understanding of plant arrangements, helping project teams evaluate construction requirements and installation considerations before implementation." },
+    { icon: "handshake", title: "Strengthen Multidisciplinary Collaboration", text: "A coordinated digital environment improves communication between process engineers, piping designers, equipment specialists and other project stakeholders." },
+    { icon: "shield", title: "Support Operational Accessibility and Maintainability", text: "Considering equipment spacing, access requirements and plant arrangements during engineering development helps create facilities that are practical to operate, inspect and maintain." },
+  ],
+  integratedTitle: "Digital Plant Engineering for New and Existing Facilities",
+  integratedIntro: "Every industrial project presents unique design challenges, whether it involves developing a new facility or modifying an operational plant.",
+  integratedCases: [
+    { title: "New Industrial Plant Development", text: "For greenfield projects, detailed 3D plant modelling supports the development of coordinated facility layouts, equipment arrangements and piping infrastructure from the early engineering stages. Integrating these requirements within a digital environment helps establish a consistent engineering foundation for subsequent project development." },
+    { title: "Existing Plant Expansion and Modification", text: "Brownfield projects require careful coordination between proposed modifications and existing infrastructure. Digital plant modelling can support the evaluation of equipment additions, layout modifications and piping integration while considering available space and existing operational requirements." },
+  ],
+  integratedClose: "Petroplantico combines process design, piping engineering and 3D plant modelling to develop coordinated solutions for both new and existing industrial environments.",
+  approachTitle: "Our 3D Plant Engineering Methodology",
+  steps: [
+    { title: "Evaluate", text: "Assess process requirements, equipment specifications, facility layouts and project-specific design objectives." },
+    { title: "Configure", text: "Develop preliminary plant arrangements, equipment positions and spatial layouts based on technical requirements." },
+    { title: "Model", text: "Create detailed 3D plant models integrating equipment, piping systems and associated infrastructure." },
+    { title: "Coordinate", text: "Evaluate spatial relationships, identify potential clashes and review multidisciplinary design requirements." },
+    { title: "Refine", text: "Optimise plant arrangements and prepare agreed digital models and engineering documentation for subsequent project activities." },
+  ],
+  applicationsTitle: "Industries We Serve",
+  applicationsIntro: "Our 3D plant design and modelling solutions address the engineering requirements of diverse industrial sectors:",
+  applications: [
+    "Chemical manufacturing",
+    "Petrochemical processing",
+    "Oil & gas facilities",
+    "Industrial refineries",
+    "Power and energy facilities",
+    "Industrial processing and manufacturing plants",
+  ],
+  applicationsNote: "Each digital plant model is developed around the technical specifications, process requirements and operational objectives of the individual facility.",
+  whyTitle: "Why Choose Petroplantico for 3D Plant Design?",
+  why: [
+    "Petroplantico Group combines advanced digital modelling technologies with multidisciplinary industrial engineering capabilities to address complex plant design requirements.",
+    "Our integrated approach connects chemical process engineering, equipment modelling, industrial piping design and plant layout development within a coordinated engineering framework.",
+    "With an emphasis on design accuracy, spatial optimisation, operational accessibility and practical construction requirements, we develop digital plant designs that deliver value beyond visualisation.",
+    "Our objective is to help industrial businesses make better engineering decisions, reduce avoidable design challenges and develop facilities with long-term operational requirements in mind.",
+  ],
+  cta: {
+    eyebrow: "Your Next Plant Project",
+    title: "Visualise Today. Build with Confidence Tomorrow.",
+    text: "The right industrial plant design brings clarity to complexity before construction begins. With Petroplantico's integrated 3D plant modelling capabilities, transform your engineering requirements into a coordinated digital foundation for your next industrial development.",
+    label: "Request a 3D Plant Design Proposal",
+  },
+};
+
 /* Services that use the long-form detail layout, keyed by slug. */
 export const SERVICE_PAGES = {
   "distillery-automation": DISTILLERY,
   "process-design": PROCESS_DESIGN,
+  "piping-design": PIPING_DESIGN,
+  "3d-plant-design": PLANT_DESIGN_3D,
 };
 
 /* ---------------------------------------------------------------- projects page */
