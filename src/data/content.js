@@ -551,3 +551,28 @@ export const SERVICE_PAGES = {
   "distillery-automation": DISTILLERY,
   "process-design": PROCESS_DESIGN,
 };
+
+/* ---------------------------------------------------------------- projects page */
+export const PROJECTS = {
+  title: "Engineering Expertise. Real-World Industrial Solutions.",
+  intro: "Explore our industrial engineering projects across process design, piping engineering, 3D plant modelling and automation, where technical expertise meets practical industrial requirements.",
+  portfolioLabel: "Our Project Portfolio",
+  portfolioTitle: "Transforming Complex Engineering Challenges into Practical Solutions.",
+  portfolioText: [
+    "Petroplantico Group brings together multidisciplinary engineering expertise and advanced design technologies to address complex industrial project requirements. Our engineering capabilities span chemical process development, industrial piping systems, detailed 3D plant modelling and plant optimisation.",
+    "From conceptual engineering to detailed design and technical documentation, our approach focuses on engineering accuracy, operational efficiency, safety and constructability. Whether supporting new industrial plant development or the optimisation of existing facilities, we develop engineering solutions aligned with project-specific technical and commercial objectives.",
+  ],
+  /* Keyed by service slug; rendered in SERVICES order. */
+  services: {
+    "distillery-automation": { title: "Distillery Automation", text: "Integrated distillery automation solutions designed to improve process control, operational efficiency and production consistency." },
+    "process-design": { title: "Chemical Process Development", text: "Advanced chemical process design and simulation services that support process optimisation, equipment modelling and efficient plant development." },
+    "piping-design": { title: "Industrial Piping Engineering", text: "Comprehensive piping design and engineering services covering 3D piping modelling, stress analysis, piping layouts and isometric drawings." },
+    "3d-plant-design": { title: "Detailed 3D Plant Modelling", text: "Advanced 3D plant design and modelling solutions that integrate equipment, piping systems and industrial plant layouts." },
+  },
+  cta: {
+    eyebrow: "Work With Us",
+    title: "Your Next Industrial Project Starts with the Right Engineering Partner.",
+    text: "Planning a new industrial facility, expanding an existing plant or looking to optimize your process systems? Partner with Petroplantico Group for integrated engineering design solutions tailored to your project requirements.",
+    label: "Discuss Your Project",
+  },
+};
